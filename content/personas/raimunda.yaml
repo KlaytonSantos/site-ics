@@ -1,0 +1,88 @@
+id: raimunda
+slug: raimunda
+status: publicado
+atualizadoEm: 2026-11-07
+nome: Raimunda
+nomeCompleto: Raimunda Silva
+idade: 41
+papel: Professora de turma multisseriada
+lugar: Escola ribeirinha, interior do Pará
+pais: BR
+ordem: 1
+fonte: Composição a partir do trabalho da equipe em escolas ribeirinhas e quilombolas do Pará.
+# Dores que a abordagem enfrenta; "principio" é o id de content/principios que responde a cada uma.
+dores:
+  - dor: As ferramentas de IA que ela conhece pedem internet, computador e uma conta para cada aluno.
+    principio: multi-user
+    resposta: O celular dela atende a turma inteira; os alunos não precisam de aparelho nem de conta.
+  - dor: A correção das 27 redações toma a noite e o fim de semana.
+    principio: proxy
+    resposta: Ela fotografa as folhas, recebe a avaliação por critério e decide o que volta para cada aluno.
+  - dor: Sinal só no trapiche da vila, e quando chove não há.
+    principio: disconnect
+    resposta: A avaliação roda no aparelho; os resultados sincronizam quando o celular pega sinal.
+citacao: Eu sei quem está ficando para trás. Só descubro tarde demais.
+ficha:
+  - rotulo: Turma
+    valor: 27 alunos, do 1º ao 5º ano, na mesma sala
+  - rotulo: Aparelho
+    valor: 1 celular Android, dela, com pouca memória livre
+  - rotulo: Conexão
+    valor: Sinal só no trapiche da vila, quando chove não há
+  - rotulo: Impressora
+    valor: "Na secretaria, na cidade: 2 h de barco"
+  - rotulo: Correção
+    valor: À mão, à noite e nos fins de semana
+dia:
+  - hora: "05:40"
+    icone: barco
+    hoje:
+      texto: Sai de casa no barco escolar, com os alunos da comunidade vizinha.
+    com:
+      texto: Sai de casa no barco escolar. Nada muda aqui, e não precisa mudar.
+  - hora: "07:00"
+    icone: pessoas
+    hoje:
+      texto: Começa a aula com cinco anos escolares diferentes na mesma sala.
+      dor: Não dá para acompanhar 27 níveis de leitura ao mesmo tempo.
+    com:
+      texto: Começa a aula já sabendo, pelo último relatório, quais alunos precisam de reforço em escrita.
+      ganho: Grupos montados pelo que cada aluno precisa.
+  - hora: "09:30"
+    icone: folha
+    hoje:
+      texto: Aplica uma produção de texto em papel para a turma toda.
+    com:
+      texto: Aplica a mesma produção de texto, em papel, na folha padronizada.
+  - hora: "11:30"
+    icone: camera
+    hoje:
+      texto: Recolhe as 27 folhas e leva para casa.
+      dor: As ferramentas de IA que conhece pedem internet, computador e conta para cada aluno.
+    com:
+      texto: Fotografa as 27 folhas com o próprio celular, em cerca de dez minutos, sem internet.
+      ganho: Um aparelho para a turma inteira; os alunos não precisam de nada.
+  - hora: "20:00"
+    icone: relogio
+    hoje:
+      texto: Corrige as redações à mão depois do jantar.
+      dor: A correção toma a noite e o fim de semana.
+    com:
+      texto: As redações já foram avaliadas no aparelho, critério por critério.
+      ganho: A noite volta a ser dela.
+  - hora: Sábado
+    icone: sem-sinal
+    hoje:
+      texto: Vai até o trapiche para tentar lançar as notas no sistema da secretaria.
+      dor: Os dados da turma quase nunca chegam a quem decide.
+    com:
+      texto: Quando o celular pega sinal no trapiche, os resultados sincronizam sozinhos.
+      ganho: A secretaria vê a turma sem que ninguém precise digitar nada.
+  - hora: Depois
+    icone: impressora
+    hoje:
+      texto: Três semanas depois, devolve as redações corrigidas; a turma já está em outro conteúdo.
+      dor: A devolutiva chega tarde demais para mudar alguma coisa.
+    com:
+      texto: Na aula seguinte, lê a devolutiva com cada grupo no celular; a versão impressa vem com o material da semana.
+      ganho: O retorno chega enquanto o texto ainda está fresco.

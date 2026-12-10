@@ -1,0 +1,193 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Icone from '../components/Icone.astro';
+import { rota } from '../lib/url';
+
+const cenariosEstudante = [
+  {
+    titulo: 'Diante do Bloqueio em Tarefas Complexas',
+    tradicional: 'O aluno erra uma questão difícil de redação ou cálculo; o sistema repete a pergunta com cronômetro reduzido, disparando ansiedade e abandono da aba.',
+    ics: 'O Agente Positivo detecta o aumento de hesitação e propõe: "Essa questão tem muitas camadas. Que tal quebrarmos ela em duas partes simples primeiro?". A ansiedade é amortecida e a autoeficácia é preservada.',
+  },
+  {
+    titulo: 'Construção da Motivação Intrínseca',
+    tradicional: 'Recompensas externas frágeis (badges vazios, placares de líderes) que incentivam "jogar com o sistema" ou colar em vez de aprender.',
+    ics: 'O POLM mostra o crescimento pessoal e a evolução das forças do estudante ("Você hoje demonstrou persistência analítica 40% maior que na semana passada"), estimulando a satisfação genuína pelo progresso.',
+  },
+  {
+    titulo: 'Andaimes Emocionais em Momentos de Crise',
+    tradicional: 'Nenhuma resposta afetiva; se o aluno demonstra frustração intensa ou desânimo, o sistema emite apenas "resposta incorreta".',
+    ics: 'Validação empática imediata, sugestão de exercício de respiração e notificação discreta (com consentimento) para que o educador ofereça apoio humano.',
+  },
+] as const;
+
+const cenariosEducador = [
+  {
+    titulo: 'Automação de Tarefas Administrativas e Repetitivas',
+    detalhe: 'Correção diagnóstica preliminar de redações e exercícios abertos, compilação de presenças e relatórios burocráticos são automatizados com segurança, devolvendo horas semanais de planejamento para o docente.',
+  },
+  {
+    titulo: 'Insights Diagnósticos em Tempo Real',
+    detalhe: 'Em vez de esperar o final do bimestre para descobrir que metade da turma não compreendeu um conceito-chave ou está estressada, o professor visualiza mapas de calor socioemocionais antes do início da aula seguinte.',
+  },
+  {
+    titulo: 'Preservação da Autoridade e Liderança Pedagógica',
+    detalhe: 'O ICS não impõe caminhos obrigatórios. Todas as intervenções sugeridas pelos agentes podem ser ajustadas, pausadas ou canceladas pelo professor, que permanece o árbitro soberano da experiência educacional.',
+  },
+] as const;
+---
+
+<Base titulo="Aplicações e Benefícios Práticos · Sistemas Inteligentes de Cuidado" secao="aplicacoes">
+  <!-- ABERTURA -->
+  <section class="border-b border-line bg-surface pt-12 pb-16 sm:pt-16 sm:pb-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="rotulo inline-flex items-center gap-2 text-tide" data-revelar>
+          <span class="h-2 w-2 rounded-full bg-tide"></span>
+          Prática Educacional & Impacto
+        </p>
+        <h1 class="mt-4 font-display text-4xl leading-[1.08] font-extrabold text-ink sm:text-5xl" data-revelar style="--i:1">
+          Aplicações e Benefícios Práticos do ICS
+        </h1>
+        <p class="mt-6 text-lg leading-relaxed text-text-2 sm:text-xl" data-revelar style="--i:2">
+          Descubra como o cuidado inteligente se manifesta no cotidiano escolar, libertando educadores da sobrecarga burocrática e proporcionando aos estudantes uma jornada de aprendizado segura, motivadora e acolhedora.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS PARA ESTUDANTES -->
+  <section class="border-b border-line bg-nevoa py-16 sm:py-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <Secao
+        rotulo="Experiência Discente"
+        titulo="Para Estudantes: Segurança Afetiva para Voar Alto"
+      >
+        <p class="mt-4 max-w-3xl text-lg text-text-2">
+          Aprender não pode ser um processo punitivo. Veja como o ICS transforma a experiência do estudante em cenários práticos:
+        </p>
+      </Secao>
+
+      <div class="mt-12 space-y-6">
+        {
+          cenariosEstudante.map((c, i) => (
+            <div class="rounded-2xl border border-line bg-surface p-6 shadow-card sm:p-8" data-revelar>
+              <div class="flex items-center gap-3">
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-deep font-tech text-sm font-bold text-white">
+                  0{i + 1}
+                </span>
+                <h3 class="font-display text-xl font-bold text-ink">{c.titulo}</h3>
+              </div>
+
+              <div class="mt-6 grid gap-6 md:grid-cols-2">
+                <div class="rounded-xl border-l-4 border-falta bg-falta/10 p-5">
+                  <span class="mb-1.5 block text-xs font-bold tracking-wider text-falta uppercase">Como Ocorre no ITS Tradicional</span>
+                  <p class="text-sm leading-relaxed text-text-2">{c.tradicional}</p>
+                </div>
+
+                <div class="rounded-xl border-l-4 border-deep bg-foam/40 p-5">
+                  <span class="mb-1.5 block text-xs font-bold tracking-wider text-deep uppercase">Como o ICS Resolve com Cuidado</span>
+                  <p class="text-sm leading-relaxed font-medium text-ink">{c.ics}</p>
+                </div>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+
+      <!-- Resumo dos Ganhos do Estudante -->
+      <div class="mt-12 grid gap-6 sm:grid-cols-3" data-cascata>
+        <div class="rounded-2xl border border-line bg-surface p-6 text-center shadow-sm" data-revelar>
+          <span class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-foam text-deep">
+            <Icone nome="check" tamanho={22} />
+          </span>
+          <h4 class="font-display font-bold text-ink">Redução da Ansiedade</h4>
+          <p class="mt-2 text-xs leading-relaxed text-text-2">Feedback que desdramatiza o erro e desconstrói o pânico perante provas.</p>
+        </div>
+
+        <div class="rounded-2xl border border-line bg-surface p-6 text-center shadow-sm" data-revelar>
+          <span class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-foam text-deep">
+            <Icone nome="sincronizar" tamanho={22} />
+          </span>
+          <h4 class="font-display font-bold text-ink">Suporte Contínuo</h4>
+          <p class="mt-2 text-xs leading-relaxed text-text-2">Presença empática disponível para tirar dúvidas em horários extraclasse sem julgamentos.</p>
+        </div>
+
+        <div class="rounded-2xl border border-line bg-surface p-6 text-center shadow-sm" data-revelar>
+          <span class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-foam text-deep">
+            <Icone nome="pessoas" tamanho={22} />
+          </span>
+          <h4 class="font-display font-bold text-ink">Motivação Intrínseca</h4>
+          <p class="mt-2 text-xs leading-relaxed text-text-2">Estudo guiado por curiosidade e senso de realização em vez de coerção.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS PARA EDUCADORES -->
+  <section class="bg-surface py-16 sm:py-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <Secao
+        rotulo="Empoderamento Docente"
+        titulo="Para Educadores: Liberando Tempo para o Olho no Olho"
+      >
+        <p class="mt-4 max-w-3xl text-lg text-text-2">
+          O professor não deve ser visto como um operário que preenche planilhas, mas como o mediador primordial do desenvolvimento humano.
+        </p>
+      </Secao>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-3" data-cascata>
+        {
+          cenariosEducador.map((e, i) => (
+            <div class="flex flex-col justify-between rounded-2xl border border-line bg-nevoa p-8 shadow-sm" data-revelar>
+              <div>
+                <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-ink font-tech text-sm font-bold text-signal">
+                  0{i + 1}
+                </span>
+                <h3 class="mt-5 font-display text-xl font-bold text-ink">{e.titulo}</h3>
+                <p class="mt-4 text-sm leading-relaxed text-text-2">{e.detalhe}</p>
+              </div>
+
+              <div class="mt-8 border-t border-line pt-4">
+                <span class="inline-flex items-center gap-1.5 text-xs font-bold text-deep">
+                  <Icone nome="check" tamanho={14} /> Foco no Cuidado Humano
+                </span>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+
+      <!-- O PACTO DE NÃO SUBSTITUIÇÃO -->
+      <div class="mt-14 rounded-2xl bg-ink p-8 text-white shadow-xl sm:p-10" data-revelar>
+        <div class="grid items-center gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <span class="text-xs font-bold tracking-widest text-signal uppercase">Compromisso Fundamental</span>
+            <h3 class="mt-2 font-display text-2xl font-bold sm:text-3xl">A IA não substitui a autoridade do educador</h3>
+            <p class="mt-4 text-sm leading-relaxed text-mist sm:text-base">
+              Ao contrário de propostas tecnocráticas que buscam "automatizar a docência", o ICS foi projetado para amplificar a capacidade de escuta, afeto e intervenção pedagógica do professor. O sistema fornece sínteses analíticas claras e alertas precoces, mas a decisão sobre intervenções pertence irrevogavelmente ao educador.
+            </p>
+          </div>
+          <div class="flex justify-start lg:col-span-4 lg:justify-end">
+            <a href={rota('contato')} class="inline-flex items-center gap-2 rounded-full bg-signal px-6 py-3.5 text-sm font-bold text-ink transition-colors hover:bg-cyan-300">
+              Pilotos para Educadores <Icone nome="seta" tamanho={16} />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAVEGAÇÃO -->
+  <section class="border-t border-line bg-surface py-12">
+    <div class="mx-auto flex max-w-site flex-wrap items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <a href={rota('arquitetura')} class="inline-flex items-center gap-2 text-sm font-bold text-text-2 hover:text-ink">
+        <Icone nome="seta-esq" tamanho={16} /> Voltar para Arquitetura
+      </a>
+      <a href={rota('etica')} class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-deep">
+        Avançar para Diretrizes Éticas <Icone nome="seta" tamanho={16} />
+      </a>
+    </div>
+  </section>
+</Base>

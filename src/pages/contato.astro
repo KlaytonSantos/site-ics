@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import Contato from '../components/Contato.astro';
+import { carregarConteudo } from '../lib/conteudo';
+
+const { t } = await carregarConteudo();
+const txt = t.contato;
+---
+
+<Base titulo={txt.meta.titulo} descricao={txt.meta.descricao} secao="contato">
+  <section class="bg-nevoa py-16 sm:py-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <Contato nivel="h1" />
+    </div>
+  </section>
+</Base>

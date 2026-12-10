@@ -1,0 +1,54 @@
+# Nomes que aparecem nas listas e fichas do acervo.
+tipos:
+  publicacao: { singular: Publicação, plural: Publicações }
+  apresentacao: { singular: Apresentação, plural: Apresentações }
+  projeto: { singular: Projeto, plural: Projetos }
+  relatorio: { singular: Relatório, plural: Relatórios }
+formatos:
+  artigo: Artigo
+  capitulo: Capítulo de livro
+  resumo-estendido: Resumo estendido
+  tese: Tese
+  relatorio-tecnico: Relatório técnico
+  slides: Slides
+  video: Vídeo
+  poster: Pôster
+  comunicacao-oral: Comunicação oral
+situacoes:
+  planejado: Planejado
+  em-andamento: Em andamento
+  concluido: Concluído
+tiposDeLink:
+  doi: DOI
+  pdf: PDF
+  site: Site
+  repositorio: Repositório
+  video: Vídeo
+  slides: Slides
+  dados: Dados
+# Continente de cada país (código ISO) que aparece nos dados, para agrupar listas.
+# Ao cadastrar uma instituição de um país novo, acrescente o país aqui.
+continentes:
+  BR: América Latina
+  CO: América Latina
+  MX: América Latina
+  PE: América Latina
+  CL: América Latina
+  AR: América Latina
+  UY: América Latina
+  MZ: África
+  AO: África
+  KE: África
+  GH: África
+  NG: África
+  TZ: África
+  ZA: África
+  UG: África
+  IN: Ásia
+  BD: Ásia
+  ID: Ásia
+  CN: Ásia
+  PT: Europa
+continenteOutros: Outros
+# Meses abreviados, para datas como "14 out. 2026".
+meses: [jan., fev., mar., abr., maio, jun., jul., ago., set., out., nov., dez.]

@@ -1,0 +1,15 @@
+id: disconnect
+slug: disconnect
+status: publicado
+atualizadoEm: 2026-11-07
+ordem: 2
+termo: Disconnect
+icone: sem-sinal
+titulo: Usar a internet quando houver, nunca depender dela
+texto: Tudo funciona no aparelho; a rede só sincroniza.
+resumo:
+  titulo: Sem depender da internet
+  texto: Usa a conexão quando existe; funciona quando não existe.
+# Definição da publicação UNESCO UNITWIN (Isotani et al., 2023), traduzida.
+definicao: >-
+  A solução não exige internet para funcionar. Usa a conexão sempre que houver, para atualizar os modelos, coletar dados e dar retorno a quem usa.

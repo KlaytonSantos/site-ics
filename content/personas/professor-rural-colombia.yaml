@@ -1,0 +1,29 @@
+# Persona composta: não é uma pessoa real. Baseada no estudo de caso da Colômbia da publicação UNESCO UNITWIN.
+id: professor-rural-colombia
+slug: professor-rural-colombia
+status: publicado
+atualizadoEm: 2026-11-12
+ordem: 2
+nome: Andrés
+nomeCompleto: Andrés Rojas
+papel: Professor de escola rural do ensino primário
+lugar: Vichada, Colômbia
+pais: CO
+fonte: Composição a partir do estudo de caso da Colômbia (publicação UNESCO UNITWIN).
+ficha:
+  - rotulo: Conexão
+    valor: 14,5% das casas de Vichada têm internet
+  - rotulo: Aparelhos
+    valor: 34% das casas do país têm computador ou tablet
+  - rotulo: Tarefa
+    valor: Ensinar pensamento computacional e o que é IA
+dores:
+  - dor: Ferramentas de ensino e de avaliação com IA que funcionam sem rede chegam de forma desigual aos departamentos.
+    principio: disconnect
+    resposta: As atividades de formação e de sala funcionam sem conexão, com material impresso.
+  - dor: Os alunos do primário nunca usaram um computador.
+    principio: unskillfulness
+    resposta: O Biobots, um jogo de tabuleiro, apresenta algoritmos e resolução de problemas sem aparelho digital.
+  - dor: Falta verba para material impresso, adaptação de língua e tempo de formação.
+    principio: conformity
+    resposta: A formação parte do que a escola já tem, com kits impressos, simulações de baixa tecnologia e bolsas com parceiros locais.

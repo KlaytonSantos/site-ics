@@ -1,0 +1,21 @@
+---
+/** Marca: os dois anéis em quarto e o ponto (o motivo do deck), mais o nome. */
+import { carregarConteudo } from '../lib/conteudo';
+
+interface Props {
+  class?: string;
+}
+const { class: classe = '' } = Astro.props;
+const { site } = await carregarConteudo();
+---
+
+<span class={`inline-flex items-center gap-2.5 ${classe}`}>
+  <svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true" class="marca-simbolo shrink-0">
+    <path d="M0 0a32 32 0 0 0 32 32V21A21 21 0 0 1 11 0Z" fill="currentColor" class="text-deep"></path>
+    <path d="M16 48a32 32 0 0 1 32-32v11a21 21 0 0 0-21 21Z" fill="#13c9ee"></path>
+    <circle cx="7" cy="41" r="6" fill="currentColor" class="ponto"></circle>
+  </svg>
+  <span class="font-display text-[1.05rem] leading-none font-extrabold tracking-tight">
+    {site.marca.inicio} <span class="font-semibold">{site.marca.fim}</span>
+  </span>
+</span>

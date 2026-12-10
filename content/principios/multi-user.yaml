@@ -1,0 +1,15 @@
+id: multi-user
+slug: multi-user
+status: publicado
+atualizadoEm: 2026-11-07
+ordem: 4
+termo: Multi-user
+icone: pessoas
+titulo: Recursos compartilhados
+texto: Um aparelho atende uma turma inteira.
+resumo:
+  titulo: Um aparelho para a turma
+  texto: O celular do professor atende a sala inteira.
+# Definição da publicação UNESCO UNITWIN (Isotani et al., 2023), traduzida.
+definicao: >-
+  Aparelhos e programas são compartilhados o tempo todo. Soluções que exigem login individual ou registram as interações de cada pessoa dificilmente funcionam nesse contexto.

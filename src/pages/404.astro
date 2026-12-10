@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Icone from '../components/Icone.astro';
+import { carregarConteudo } from '../lib/conteudo';
+import { rota } from '../lib/url';
+
+const { t } = await carregarConteudo();
+const txt = t.erro404;
+---
+
+<Base titulo={txt.meta.titulo}>
+  <section class="bg-nevoa py-24 sm:py-32">
+    <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
+      <p class="rotulo text-falta">{txt.anotacao}</p>
+      <h1 class="mt-4 font-display text-4xl font-bold tracking-tight text-ink sm:text-5xl">{txt.titulo}</h1>
+      <p class="mt-4 text-lg text-text-2">{txt.texto}</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href={rota()} class="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 font-bold text-white transition-colors hover:bg-deep">{txt.botaoInicio}</a>
+        <a href={rota('arquitetura')} class="inline-flex items-center gap-2 rounded-full bg-surface px-6 py-3 font-bold text-ink shadow-[inset_0_0_0_1.5px_var(--color-mist)] transition-colors hover:bg-foam">{txt.botaoSecundario} <Icone nome="seta" tamanho={16} /></a>
+      </div>
+    </div>
+  </section>
+</Base>

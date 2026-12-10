@@ -1,0 +1,21 @@
+# Menu principal com as novas abas do projeto ICS
+itens:
+  - secao: inicio
+    rotulo: Início
+    caminho: ""
+  - secao: contexto
+    rotulo: Contexto & Desafios
+    caminho: contexto
+  - secao: arquitetura
+    rotulo: Arquitetura
+    caminho: arquitetura
+  - secao: aplicacoes
+    rotulo: Aplicações & Benefícios
+    caminho: aplicacoes
+  - secao: etica
+    rotulo: Diretrizes Éticas
+    caminho: etica
+# Botão de contato (cabeçalho, menu e rodapé).
+contato:
+  rotulo: Fale conosco
+  caminho: contato

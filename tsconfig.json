@@ -1,0 +1,19 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "types": ["node"],
+    "paths": { "@aied/content": ["./packages/content/src/index.ts"] }
+  },
+  "include": [".astro/types.d.ts", "src/**/*", "packages/**/*", "astro.config.ts"],
+  "exclude": ["dist", "node_modules"]
+}

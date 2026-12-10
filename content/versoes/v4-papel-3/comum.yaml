@@ -1,0 +1,43 @@
+# Textos compartilhados entre páginas: cabeçalho, rodapé e bloco "Fale conosco".
+# Onde aparece {algo} entre chaves, o site troca pelo valor correspondente.
+
+base:
+  pularParaConteudo: Pular para o conteúdo
+  tituloDaInicio: "{site} · Florescimento Humano e Bem-Estar na Educação"
+  tituloDaPagina: "{titulo} · {site}"
+  progressoDeLeitura: Progresso de leitura. Voltar ao topo
+
+cabecalho:
+  paginaInicial: "{site}, página inicial"
+  menuPrincipal: Principal
+  abrirMenu: Abrir menu
+
+rodape:
+  navegacao: Rodapé
+  navegar: Navegar
+  contato: Contato
+  faleConosco: Enviar uma mensagem
+  estaPagina: Esta página
+  pesoAntes: Transferiu
+  pesoMarcador: …
+  pesoDepois: até aqui.
+  pesoUnidade: KB
+  offlineInicial: Páginas visitadas ficam guardadas para ler sem internet.
+  offlineConectado: Conectado. Páginas visitadas ficam guardadas para ler sem internet.
+  offlineSemRede: Sem internet agora. Você está lendo a cópia guardada neste aparelho.
+
+contato:
+  rotulo: Contato
+  titulo: Fale conosco
+  texto: >-
+    Entre em contato para colaborar em pesquisas sobre Sistemas Inteligentes de Cuidado (ICS), propor parcerias educacionais ou implementar a arquitetura P-EDM e POLM na sua instituição.
+  horaLocal: "Horário local da equipe:"
+  expedienteAberto: Horário de expediente da equipe de pesquisa.
+  expedienteFechado: "Fora do expediente: responderemos no próximo dia útil."
+  rascunho: Envie uma mensagem
+  nome: Seu nome
+  instituicao: Escola, universidade ou instituição
+  mensagem: Mensagem
+  enviar: Enviar mensagem
+  enviado: Mensagem registrada! Agradecemos seu interesse no ICS.
+  aviso: Preencha seus dados e escreva sua mensagem para a equipe.

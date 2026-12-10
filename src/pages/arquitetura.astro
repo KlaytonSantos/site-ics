@@ -1,0 +1,413 @@
+---
+import Base from '../layouts/Base.astro';
+import Secao from '../components/Secao.astro';
+import Icone from '../components/Icone.astro';
+import { rota } from '../lib/url';
+
+const dimensoesAprendiz = [
+  {
+    nome: 'Dimensão Acadêmica',
+    subtitulo: 'Estruturas de Conhecimento & Habilidades',
+    metricas: ['Conceitos dominados', 'Velocidade de assimilação', 'Estratégias de resolução de problemas'],
+    cor: 'border-tide',
+  },
+  {
+    nome: 'Dimensão Comportamental',
+    subtitulo: 'Padrões de Interação & Persistência',
+    metricas: ['Tempo de engajamento ativo', 'Resiliência após erros', 'Uso consciente de pausas'],
+    cor: 'border-deep',
+  },
+  {
+    nome: 'Dimensão Socioemocional Positiva',
+    subtitulo: 'Afeto & Florescimento Psicológico',
+    metricas: ['Sentimento de pertencimento', 'Autoeficácia percebida', 'Estado de fluxo (Flow de Csikszentmihalyi)'],
+    cor: 'border-signal',
+  },
+] as const;
+---
+
+<Base titulo="Arquitetura do Sistema · Como o ICS Funciona" secao="arquitetura">
+  <!-- ABERTURA -->
+  <section class="border-b border-line bg-surface pt-12 pb-16 sm:pt-16 sm:pb-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="rotulo inline-flex items-center gap-2 text-deep" data-revelar>
+          <span class="h-2 w-2 rounded-full bg-signal"></span>
+          Engenharia Sociotécnica
+        </p>
+        <h1 class="mt-4 font-display text-4xl leading-[1.08] font-extrabold text-ink sm:text-5xl" data-revelar style="--i:1">
+          Arquitetura dos Sistemas Inteligentes de Cuidado (ICS)
+        </h1>
+        <p class="mt-6 text-lg leading-relaxed text-text-2 sm:text-xl" data-revelar style="--i:2">
+          O ICS substitui o modelo clássico de 4 componentes dos ITS (Domínio, Aluno, Tutor, Interface) por uma malha dinâmica orientada ao florescimento humano, co-regulação multiagente e transparência aberta.
+        </p>
+      </div>
+
+      <!-- VISÃO SISTÊMICA -->
+      <div class="mt-14 rounded-2xl border border-line bg-nevoa p-6 shadow-sm sm:p-10" data-revelar>
+        <div class="border-b border-line pb-6">
+          <p class="rotulo text-text-3">Visão Sistêmica de Camadas</p>
+          <h2 class="mt-1 font-display text-xl font-bold text-ink">Os 4 Pilares Interconectados do ICS</h2>
+        </div>
+
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-xl border border-line bg-surface p-5 shadow-sm">
+            <span class="font-tech text-xs font-bold text-deep">PILAR 1</span>
+            <h3 class="mt-2 font-display text-base font-bold text-ink">Modelo do Domínio Humano</h3>
+            <p class="mt-2 text-xs leading-relaxed text-text-2">
+              Integração tridimensional: Competências curriculares + Indicadores de bem-estar + Equidade educacional.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-line bg-surface p-5 shadow-sm">
+            <span class="font-tech text-xs font-bold text-deep">PILAR 2</span>
+            <h3 class="mt-2 font-display text-base font-bold text-ink">Aprendiz Multidimensional</h3>
+            <p class="mt-2 text-xs leading-relaxed text-text-2">
+              Mapeamento holístico de três eixos: Acadêmico, Comportamental e Socioemocional (pertencimento, autoeficácia e flow).
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-line bg-surface p-5 shadow-sm">
+            <span class="font-tech text-xs font-bold text-deep">PILAR 3</span>
+            <h3 class="mt-2 font-display text-base font-bold text-ink">Pedagogia de Cuidado</h3>
+            <p class="mt-2 text-xs leading-relaxed text-text-2">
+              Agentes Pedagógicos + Agentes Positivos operando em um Mecanismo de Co-regulação recíproco e contínuo.
+            </p>
+          </div>
+
+          <div class="rounded-xl border border-line bg-surface p-5 shadow-sm">
+            <span class="font-tech text-xs font-bold text-deep">PILAR 4</span>
+            <h3 class="mt-2 font-display text-base font-bold text-ink">Motor P-EDM e POLM</h3>
+            <p class="mt-2 text-xs leading-relaxed text-text-2">
+              Mineração de dados de forças positivas e painel aberto auditável onde estudante e docente cocriam estratégias.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. MODELO DO DOMÍNIO HUMANO -->
+  <section class="border-b border-line bg-surface py-16 sm:py-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <div class="grid items-center gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-6">
+          <Secao
+            rotulo="Pilar 01"
+            titulo="Modelo do Domínio Humano (Human Domain Model)"
+          >
+            <p class="mt-4 text-lg leading-relaxed text-text-2">
+              Nos ITS convencionais, o "Domain Model" é apenas uma rede de tópicos curriculares (ex.: frações, sintaxe). No ICS, o <strong class="text-ink">Human Domain Model</strong> reconhece que a aquisição do saber não ocorre no vácuo:
+            </p>
+          </Secao>
+
+          <div class="mt-8 space-y-4">
+            <div class="flex items-start gap-4 rounded-xl border border-line bg-nevoa p-5">
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-deep font-bold text-white">1</span>
+              <div>
+                <h3 class="font-display font-bold text-ink">Conhecimento Acadêmico Rigoroso</h3>
+                <p class="mt-1 text-sm text-text-2">Grafos de conceitos, habilidades e competências estruturados em progressões pedagógicas sólidas.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 rounded-xl border border-line bg-nevoa p-5">
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-tide font-bold text-white">2</span>
+              <div>
+                <h3 class="font-display font-bold text-ink">Indicadores de Bem-Estar Psicológico</h3>
+                <p class="mt-1 text-sm text-text-2">Limiares de fadiga, tolerância à frustração e estados motivacionais associados a cada etapa do conteúdo.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 rounded-xl border border-line bg-nevoa p-5">
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-signal font-bold text-ink">3</span>
+              <div>
+                <h3 class="font-display font-bold text-ink">Equidade Educacional Contextual</h3>
+                <p class="mt-1 text-sm text-text-2">Calibração das expectativas considerando disparidades de acesso digital, contexto socioeconômico e ritmo individual.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6" data-revelar>
+          <div class="relative mx-auto flex aspect-square w-full max-w-md flex-col items-center justify-center rounded-2xl bg-ink p-8 text-center text-white shadow-xl">
+            <div class="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-tr from-signal/15 via-transparent to-deep/25"></div>
+
+            <span class="relative font-tech text-xs tracking-widest text-signal uppercase">Tríade de Equilíbrio</span>
+            <h3 class="relative mt-3 font-display text-2xl font-bold">Human Domain Model</h3>
+            <p class="relative mt-3 max-w-xs text-sm leading-relaxed text-mist">
+              O ICS não avança para o próximo nó conceitual se o indicador de bem-estar apontar saturação ou ansiedade extrema.
+            </p>
+
+            <div class="relative mt-8 grid w-full grid-cols-3 gap-2.5 text-xs font-semibold">
+              <div class="rounded-lg border border-white/10 bg-white/10 p-3 text-cyan-300">
+                Acadêmico
+              </div>
+              <div class="rounded-lg border border-signal/30 bg-signal/20 p-3 text-signal">
+                Bem-Estar
+              </div>
+              <div class="rounded-lg border border-white/10 bg-white/10 p-3 text-foam">
+                Equidade
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. MODELO DO APRENDIZ MULTIDIMENSIONAL -->
+  <section class="border-b border-line bg-nevoa py-16 sm:py-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <Secao
+        rotulo="Pilar 02"
+        titulo="Modelo do Aprendiz Multidimensional"
+      >
+        <p class="mt-4 max-w-3xl text-lg text-text-2">
+          Em vez de reduzir o estudante a um vetor de probabilidades de acerto (como na Teoria de Resposta ao Item clássica), o ICS mapeia o aprendiz em três dimensões vitais:
+        </p>
+      </Secao>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3" data-cascata>
+        {
+          dimensoesAprendiz.map((d) => (
+            <div class={`rounded-2xl border-t-4 ${d.cor} bg-surface p-6 shadow-card sm:p-8`} data-revelar>
+              <h3 class="font-display text-xl font-bold text-ink">{d.nome}</h3>
+              <p class="mt-1 text-xs font-semibold text-text-3">{d.subtitulo}</p>
+              <ul class="mt-6 space-y-3 border-t border-line pt-4 text-sm text-text-2">
+                {d.metricas.map((m) => (
+                  <li class="flex items-center gap-2.5">
+                    <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-deep"></span>
+                    <span>{m}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+
+      <!-- DESTAQUE FLOW E AUTOEFICÁCIA -->
+      <div class="mt-8 rounded-2xl border border-line bg-surface p-6 shadow-sm sm:p-8" data-revelar>
+        <div class="grid items-center gap-6 sm:grid-cols-2">
+          <div>
+            <h3 class="font-display text-lg font-bold text-ink">Métricas Positivas de Florescimento</h3>
+            <p class="mt-2 text-sm leading-relaxed text-text-2">
+              O modelo prioriza indicadores de psicologia positiva: o <strong class="text-ink">estado de fluxo (flow)</strong> — a perfeita harmonia entre desafio e competência —, o <strong class="text-ink">senso de pertencimento</strong> com o grupo escolar e a <strong class="text-ink">autoeficácia</strong> (a crença profunda do aluno em sua capacidade de superar obstáculos).
+            </p>
+          </div>
+          <div class="flex flex-wrap justify-start gap-2 sm:justify-end">
+            <span class="rounded-full bg-foam px-3.5 py-1.5 text-xs font-bold text-deep">Autoeficácia Elevada</span>
+            <span class="rounded-full bg-signal/20 px-3.5 py-1.5 text-xs font-bold text-ink">Estado de Flow</span>
+            <span class="rounded-full bg-mist/40 px-3.5 py-1.5 text-xs font-bold text-deep">Pertencimento Ativo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MODELO PEDAGÓGICO DE CUIDADO & CO-REGULAÇÃO -->
+  <section class="border-b border-white/10 bg-ink py-20 text-white sm:py-28">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <Secao
+        rotulo="Pilar 03"
+        titulo="Modelo Pedagógico de Cuidado: A Co-regulação Multiagente"
+        escuro
+      >
+        <p class="mt-4 max-w-3xl text-lg text-mist">
+          A tomada de decisão não fica sob um único agente inflexível. Dois núcleos inteligentes colaboram de forma dialética e recíproca:
+        </p>
+      </Secao>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-2">
+        <!-- Agentes Pedagógicos -->
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-8 sm:p-10" data-revelar>
+          <div class="flex items-center gap-3.5">
+            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-signal text-ink">
+              <Icone nome="livro" tamanho={22} />
+            </span>
+            <div>
+              <p class="text-xs font-bold tracking-widest text-signal uppercase">Núcleo Epistêmico</p>
+              <h3 class="font-display text-2xl font-bold text-white">Agentes Pedagógicos</h3>
+            </div>
+          </div>
+          <ul class="mt-6 space-y-3.5 text-sm leading-relaxed text-mist">
+            <li class="flex items-start gap-2.5">
+              <span class="font-bold text-signal">•</span>
+              <span><strong class="text-white">Instrução Guiada:</strong> Apresentação de conteúdos em microetapas adaptadas ao estilo de raciocínio.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-bold text-signal">•</span>
+              <span><strong class="text-white">Feedback Formativo:</strong> Orientações que explicam os "porquês" em vez de apenas emitir notas certas/erradas.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-bold text-signal">•</span>
+              <span><strong class="text-white">Planejamento de Metas:</strong> Estruturação de trajetórias de estudo com ritmo sugerido e flexível.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Agentes Positivos -->
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-8 sm:p-10" data-revelar style="--i:1">
+          <div class="flex items-center gap-3.5">
+            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-cyan-300 text-ink">
+              <Icone nome="pessoas" tamanho={22} />
+            </span>
+            <div>
+              <p class="text-xs font-bold tracking-widest text-cyan-300 uppercase">Núcleo Afetivo & Cuidado</p>
+              <h3 class="font-display text-2xl font-bold text-white">Agentes Positivos</h3>
+            </div>
+          </div>
+          <ul class="mt-6 space-y-3.5 text-sm leading-relaxed text-mist">
+            <li class="flex items-start gap-2.5">
+              <span class="font-bold text-cyan-300">•</span>
+              <span><strong class="text-white">Acolhimento da Frustração:</strong> Validação de sentimentos difíceis antes de propor novas tentativas.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-bold text-cyan-300">•</span>
+              <span><strong class="text-white">Regulação de Estresse:</strong> Intervenções de respiração, incentivo reflexivo e sugestão de micropausas ativas.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="font-bold text-cyan-300">•</span>
+              <span><strong class="text-white">Foco em Forças Pessoais:</strong> Destaque para a persistência, criatividade e progresso relativo do aprendiz.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mecanismo de Co-regulação -->
+      <div class="mt-12 rounded-2xl border border-signal/30 bg-deep/25 p-8 sm:p-10" data-revelar>
+        <span class="rotulo text-signal">O Mecanismo de Co-regulação</span>
+        <h3 class="mt-2 font-display text-2xl font-bold text-white">A Negociação Dialética entre Exigência e Suporte</h3>
+        <p class="mt-4 text-base leading-relaxed text-foam">
+          A co-regulação opera como um termostato afetivo-pedagógico:
+        </p>
+
+        <div class="mt-6 grid gap-4 text-sm sm:grid-cols-3">
+          <div class="rounded-xl border border-white/10 bg-white/[0.06] p-5">
+            <span class="mb-2 inline-block rounded-md bg-falta/30 px-2 py-0.5 font-tech text-[0.68rem] font-bold text-falta-claro uppercase">Sobrecarga</span>
+            <strong class="block text-white">Estresse em alta e desempenho em queda</strong>
+            <p class="mt-2 text-xs leading-relaxed text-mist">O Agente Positivo assume a primazia: atenua a complexidade dos exercícios e ativa suporte afetivo imediato.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-white/[0.06] p-5">
+            <span class="mb-2 inline-block rounded-md bg-signal/20 px-2 py-0.5 font-tech text-[0.68rem] font-bold text-signal uppercase">Equilíbrio</span>
+            <strong class="block text-white">Estabilidade e autoeficácia elevadas</strong>
+            <p class="mt-2 text-xs leading-relaxed text-mist">O Agente Pedagógico introduz desafios estimulantes, expandindo a zona de desenvolvimento proximal com segurança.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-white/[0.06] p-5">
+            <span class="mb-2 inline-block rounded-md bg-cyan-300/20 px-2 py-0.5 font-tech text-[0.68rem] font-bold text-cyan-300 uppercase">Diálogo</span>
+            <strong class="block text-white">Comunicação Transparente</strong>
+            <p class="mt-2 text-xs leading-relaxed text-mist">O estudante é informado sobre as adaptações, participando conscientemente da calibragem do seu ritmo de estudo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. MOTOR P-EDM E POLM -->
+  <section class="bg-surface py-16 sm:py-24">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <Secao
+        rotulo="Pilar 04"
+        titulo="Motor P-EDM e POLM: Transparência Radical"
+      >
+        <p class="mt-4 max-w-3xl text-lg text-text-2">
+          O ICS rejeita o modelo de "caixa-preta" onde algoritmos secretos julgam e rotulam os estudantes.
+        </p>
+      </Secao>
+
+      <div class="mt-12 grid gap-10 lg:grid-cols-12">
+        <div class="space-y-6 lg:col-span-6">
+          <div class="rounded-2xl border border-line bg-nevoa p-6 sm:p-8">
+            <h3 class="font-display text-xl font-bold text-ink">P-EDM: Positive Educational Data Mining</h3>
+            <p class="mt-3 text-sm leading-relaxed text-text-2">
+              A Mineração de Dados Educacionais Positivos foca na identificação de <strong class="text-ink">padrões de sucesso, florescimento e resiliência</strong>. Em vez de apenas minerar onde o aluno fracassa, o P-EDM detecta os momentos em que o estudante atingiu o estado de fluxo, como superou bloqueios anteriores e quais tipos de suporte geraram maior bem-estar.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-line bg-nevoa p-6 sm:p-8">
+            <h3 class="font-display text-xl font-bold text-ink">POLM: Positive Open Learner Model</h3>
+            <p class="mt-3 text-sm leading-relaxed text-text-2">
+              O POLM é a interface aberta que projeta o modelo do aprendiz para os próprios atores humanos (alunos e professores). Alunos podem inspecionar o que a IA pensa sobre suas competências e sentimentos, questionar diagnósticos e ajustar metas em parceria com seus educadores.
+            </p>
+          </div>
+        </div>
+
+        <!-- SIMULADOR VISUAL POLM -->
+        <div class="lg:col-span-6" data-revelar>
+          <div class="rounded-2xl border border-line bg-ink p-6 text-white shadow-xl sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+              <div>
+                <span class="font-tech text-xs text-signal">PAINEL SIMULADO · POLM</span>
+                <h3 class="font-display text-lg font-bold text-white">Evolução de Bem-Estar & Aprendizagem</h3>
+              </div>
+              <span class="rounded-full bg-signal/20 px-3 py-1 text-xs font-bold text-signal">Modo Aluno-Professor</span>
+            </div>
+
+            <!-- Barras de Métricas -->
+            <div class="mt-6 space-y-4">
+              <div>
+                <div class="mb-1 flex justify-between text-xs text-mist">
+                  <span>Domínio Conceitual (Matemática / Resolução)</span>
+                  <span class="font-bold text-white">78%</span>
+                </div>
+                <div class="h-2 w-full rounded-full bg-white/10">
+                  <div class="h-2 rounded-full bg-signal" style="width: 78%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="mb-1 flex justify-between text-xs text-mist">
+                  <span>Sensação de Autoeficácia (Confiança na Tarefa)</span>
+                  <span class="font-bold text-cyan-300">85%</span>
+                </div>
+                <div class="h-2 w-full rounded-full bg-white/10">
+                  <div class="h-2 rounded-full bg-cyan-300" style="width: 85%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="mb-1 flex justify-between text-xs text-mist">
+                  <span>Tempo em Estado de Fluxo (Flow)</span>
+                  <span class="font-bold text-foam">65% da sessão</span>
+                </div>
+                <div class="h-2 w-full rounded-full bg-white/10">
+                  <div class="h-2 rounded-full bg-foam" style="width: 65%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="mb-1 flex justify-between text-xs text-mist">
+                  <span>Nível de Ansiedade / Tensão Detectado</span>
+                  <span class="font-bold text-falta-claro">Baixo / Sob Controle (18%)</span>
+                </div>
+                <div class="h-2 w-full rounded-full bg-white/10">
+                  <div class="h-2 rounded-full bg-falta-claro" style="width: 18%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-xl border border-white/10 bg-white/[0.06] p-4 text-xs text-mist">
+              <span class="mb-1 flex items-center gap-1.5 font-bold text-white">
+                <Icone nome="sincronizar" tamanho={14} class="text-signal" />
+                Sugestão Compartilhada do Sistema:
+              </span>
+              "Você manteve excelente persistência nos últimos 3 desafios. Que tal uma pausa de 5 minutos antes da próxima etapa de geometria?"
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAVEGAÇÃO -->
+  <section class="border-t border-line bg-surface py-12">
+    <div class="mx-auto flex max-w-site flex-wrap items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <a href={rota('contexto')} class="inline-flex items-center gap-2 text-sm font-bold text-text-2 hover:text-ink">
+        <Icone nome="seta-esq" tamanho={16} /> Voltar para Contexto & Problema
+      </a>
+      <a href={rota('aplicacoes')} class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-deep">
+        Avançar para Aplicações & Benefícios <Icone nome="seta" tamanho={16} />
+      </a>
+    </div>
+  </section>
+</Base>

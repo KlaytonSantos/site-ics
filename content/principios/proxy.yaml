@@ -1,0 +1,15 @@
+id: proxy
+slug: proxy
+status: publicado
+atualizadoEm: 2026-11-07
+ordem: 3
+termo: Proxy
+icone: professor
+titulo: Um intermediário entre a pessoa e a IA
+texto: O professor, a foto e o papel fazem a ponte.
+resumo:
+  titulo: O professor no meio
+  texto: A IA fala com o professor, que decide o que chega ao aluno.
+# Definição da publicação UNESCO UNITWIN (Isotani et al., 2023), traduzida.
+definicao: >-
+  Não se pode supor que o público final, como os estudantes, tenha aparelho ou saiba criar uma conta. Entre essa pessoa e a IA pode haver um intermediário.

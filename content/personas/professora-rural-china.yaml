@@ -1,0 +1,29 @@
+# Persona composta: não é uma pessoa real. Baseada no estudo de caso da China da publicação UNESCO UNITWIN.
+id: professora-rural-china
+slug: professora-rural-china
+status: publicado
+atualizadoEm: 2026-11-12
+ordem: 3
+nome: Lin
+nomeCompleto: Lin Hua
+papel: Professora de escola rural
+lugar: Interior da China
+pais: CN
+fonte: Composição a partir do estudo de caso da China (publicação UNESCO UNITWIN).
+ficha:
+  - rotulo: Conexão
+    valor: Pouca banda e manutenção difícil
+  - rotulo: Escola
+    valor: Faltam professores; ela cobre mais de uma disciplina
+  - rotulo: Planejamento
+    valor: Pouco tempo e pouco apoio para preparar as aulas
+dores:
+  - dor: Com pouca banda, os sistemas que dependem da nuvem param no meio da aula.
+    principio: disconnect
+    resposta: Modelos leves em servidores locais ou no aparelho corrigem tarefas e recomendam exercícios sem conexão.
+  - dor: Não há tempo nem apoio para planejar todas as aulas.
+    principio: conformity
+    resposta: Modelos de linguagem sugerem planos de aula adaptados às necessidades locais, a partir do material que ela já usa.
+  - dor: Ferramentas que passam por cima do professor acabam usadas de forma superficial.
+    principio: proxy
+    resposta: A IA trabalha para a professora, que adapta a sugestão e decide o que chega à turma.

@@ -1,0 +1,15 @@
+id: conformity
+slug: conformity
+status: publicado
+atualizadoEm: 2026-11-07
+ordem: 1
+termo: Conformity
+icone: escola
+titulo: Considerar a infraestrutura disponível
+texto: A ferramenta se adapta à sala, e não o contrário.
+resumo:
+  titulo: A escola como ela é
+  texto: Papel, quadro e o que já existe na sala.
+# Definição da publicação UNESCO UNITWIN (Isotani et al., 2023), traduzida.
+definicao: >-
+  Em vez de mudar o ambiente escolar, com formação extensa e infraestrutura nova, a solução de IA é desenvolvida a partir da infraestrutura, dos recursos e das práticas pedagógicas que já existem.

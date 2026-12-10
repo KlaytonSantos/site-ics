@@ -1,0 +1,30 @@
+# Persona composta: não é uma pessoa real. Baseada no estudo de caso do Brasil da publicação UNESCO UNITWIN
+# e no caso "Da sala de aula à rede pública".
+id: coordenadora-de-rede
+slug: coordenadora-de-rede
+status: publicado
+atualizadoEm: 2026-11-12
+ordem: 4
+nome: Cláudia
+nomeCompleto: Cláudia Matos
+papel: Coordenadora de tecnologia de uma secretaria municipal de educação
+lugar: Rede municipal, Brasil
+pais: BR
+fonte: Composição a partir do estudo de caso do Brasil (publicação UNESCO UNITWIN) e do caso de escala nacional.
+ficha:
+  - rotulo: Rede
+    valor: Escolas urbanas, rurais e ribeirinhas
+  - rotulo: Conexão
+    valor: Chega por etapas, escola por escola
+  - rotulo: Exigências
+    valor: Contrato, modelo de custo e proteção de dados de crianças
+dores:
+  - dor: A conexão chega às escolas por etapas, e o trabalho pedagógico não pode esperar.
+    principio: disconnect
+    resposta: As ferramentas trabalham sem rede e enviam os dados quando a escola se conecta.
+  - dor: Contratar exige compra pública e cláusulas de proteção de dados de estudantes menores de idade.
+    principio: conformity
+    resposta: As ferramentas foram integradas às compras e aos contratos das secretarias, com tratamento de dados pensado para crianças.
+  - dor: A competência digital dos professores da rede é muito desigual.
+    principio: unskillfulness
+    resposta: A formação é curta e se concentra em tirar a foto certa e ler o relatório.

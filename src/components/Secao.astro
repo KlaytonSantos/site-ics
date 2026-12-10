@@ -1,0 +1,33 @@
+---
+/** Abertura de seção: rótulo técnico, título e uma linha de apoio. O título aceita **destaque**. */
+import { rico } from '../lib/rico';
+
+interface Props {
+  rotulo: string;
+  titulo: string;
+  id?: string;
+  escuro?: boolean;
+  class?: string;
+  centro?: boolean;
+}
+const { rotulo, titulo, id, escuro = false, class: classe = '', centro = false } = Astro.props;
+---
+
+<div class:list={['max-w-3xl', centro && 'mx-auto text-center', classe]} data-revelar>
+  <p class:list={['rotulo inline-flex items-center gap-2', escuro ? 'text-signal' : 'text-tide']}>
+    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+      <path d="M0 0a16 16 0 0 0 16 16v-5A11 11 0 0 1 5 0Z" fill="currentColor"></path>
+    </svg>
+    {rotulo}
+  </p>
+  <h2
+    id={id}
+    class:list={[
+      'mt-3 font-display text-[1.9rem] leading-[1.08] font-extrabold tracking-tight text-balance sm:text-[2.75rem]',
+      escuro ? 'text-white' : 'text-ink',
+    ]}
+  >
+    <Fragment set:html={rico(titulo)} />
+  </h2>
+  <slot />
+</div>

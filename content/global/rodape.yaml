@@ -1,0 +1,12 @@
+# Rodapé do site ICS. "parceiros" são ids de imagens em content/midia (logos).
+resumo: >-
+  Sistemas Inteligentes de Cuidado (ICS): aliando rigor pedagógico, modelos abertos transparentes (POLM) e florescimento humano na educação.
+iniciativa:
+  rotulo: Uma iniciativa de
+  parceiros: [logo-nees, logo-iaedu-nees]
+  instituicoes: >-
+    Pesquisa e Inovação em Inteligência Artificial Educacional e Bem-Estar
+creditos: >-
+  ICS · Intelligent Care Systems. Evolução sociotécnica dos Sistemas de Tutoria Inteligente (ITS) com base em P-EDM e POLM.
+# {ano} vira o ano corrente e {site}, o nome do site.
+direitos: "© {ano} {site}"

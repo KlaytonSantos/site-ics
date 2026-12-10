@@ -1,0 +1,25 @@
+---
+import { caminhos, type NomeIcone } from '../lib/icones';
+
+interface Props {
+  nome: NomeIcone;
+  class?: string;
+  tamanho?: number;
+}
+
+const { nome, class: classe = '', tamanho = 20 } = Astro.props;
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  width={tamanho}
+  height={tamanho}
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+  class={`shrink-0 ${classe}`}><path d={caminhos[nome]}></path></svg
+>
