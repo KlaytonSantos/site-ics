@@ -1,5 +1,5 @@
 ---
-/** Abertura de seção: rótulo técnico, título e uma linha de apoio. O título aceita **destaque**. */
+/** Abertura de seção: rótulo técnico, título e uma linha de apoio. */
 import { rico } from '../lib/rico';
 
 interface Props {
@@ -14,16 +14,19 @@ const { rotulo, titulo, id, escuro = false, class: classe = '', centro = false }
 ---
 
 <div class:list={['max-w-3xl', centro && 'mx-auto text-center', classe]} data-revelar>
-  <p class:list={['rotulo inline-flex items-center gap-2', escuro ? 'text-signal' : 'text-tide']}>
-    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
-      <path d="M0 0a16 16 0 0 0 16 16v-5A11 11 0 0 1 5 0Z" fill="currentColor"></path>
-    </svg>
+  <p
+    class:list={[
+      'rotulo inline-flex items-center gap-2 rounded-full px-3 py-1',
+      escuro ? 'bg-white/10 text-cyan-300' : 'bg-mist/70 text-ink',
+    ]}
+  >
+    <span class:list={['h-1.5 w-1.5 rounded-full', escuro ? 'bg-cyan-300' : 'bg-deep']}></span>
     {rotulo}
   </p>
   <h2
     id={id}
     class:list={[
-      'mt-3 font-display text-[1.9rem] leading-[1.08] font-extrabold tracking-tight text-balance sm:text-[2.75rem]',
+      'mt-4 font-display text-[1.9rem] leading-[1.1] font-extrabold tracking-tight text-balance sm:text-[2.65rem]',
       escuro ? 'text-white' : 'text-ink',
     ]}
   >

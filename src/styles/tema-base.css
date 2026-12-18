@@ -1,26 +1,25 @@
 /*
- * Tema base do site.
- * Zera o tema padrão do Tailwind: só existem os tokens abaixo.
- * Cada versão importa este arquivo e pode acrescentar tokens em @theme, sem novas cores.
+ * Tema base do site ICS (Paleta Verde Saúde & Bem-Estar).
  */
 @theme {
   --*: initial;
 
   /* cor */
-  --color-ink: #05323c;
-  --color-deep: #0a6577;
-  --color-tide: #0e97b3;
-  --color-signal: #13c9ee;
-  --color-cyan-400: #42d4f1;
-  --color-cyan-300: #71dff5;
-  --color-mist: #a1e9f8;
-  --color-foam: #d0f4fc;
-  --color-paper: #fbfcfc;
+  --color-ink: #14532d;
+  --color-deep: #198754;
+  --color-tide: #4caf75;
+  --color-signal: #4caf75;
+  --color-cyan-400: #4caf75;
+  --color-cyan-300: #86efac;
+  --color-mist: #ddf3e4;
+  --color-foam: #f0f9f2;
+  --color-paper: #ffffff;
   --color-surface: #ffffff;
-  --color-text-2: #4d6266;
-  --color-text-3: #6b8085;
-  --color-line: #dceef1;
-  --color-reading: #1a071d;
+  --color-heading: #0f172a;
+  --color-text-2: #64748b;
+  --color-text-3: #64748b;
+  --color-line: #ddf3e4;
+  --color-reading: #0f172a;
   --color-white: #ffffff;
 
   /* tipografia */
@@ -70,7 +69,7 @@
   --radius-md: 8px;
   --radius-lg: 16px;
   --radius-full: 9999px;
-  --shadow-float: 0 12px 32px -8px rgb(5 50 60 / 0.16);
+  --shadow-float: 0 12px 32px -8px rgb(20 83 45 / 0.14);
 
   /* larguras */
   --container-prose: 65ch;

@@ -77,112 +77,164 @@ const comparativo = [
 ---
 
 <Base titulo="Visão Geral · Sistemas Inteligentes de Cuidado" secao="inicio" sobreFoto={true}>
-  <!-- ============ HERO COM ÁREA PARA IMAGEM DE FUNDO ============ -->
-  <section class="relative overflow-hidden bg-ink pt-28 pb-20 text-white sm:pt-32 sm:pb-28 lg:pt-36 lg:pb-32">
-    <!-- Camada de fundo: imagem personalizável + gradiente de leitura -->
+  <!-- ============ HERO COM ILUSTRAÇÃO REPRESENTATIVA & ÁREA DE FUNDO ============ -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-[#F0F9F2] via-[#E8F5EC] to-[#DDF3E4] pt-28 pb-20 text-reading sm:pt-32 sm:pb-24 lg:pt-36 lg:pb-28">
+    <!-- Camada de fundo personalizável + ondas suaves -->
     <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
       <img
         src={rota(IMAGEM_FUNDO_HERO)}
         alt=""
-        class="h-full w-full object-cover object-center opacity-45"
+        class="h-full w-full object-cover object-center opacity-20"
         onerror="this.remove()"
       />
-      <div class="absolute inset-0 bg-gradient-to-br from-ink/95 via-ink/80 to-deep/75"></div>
-      <div class="hero-grade absolute inset-0 opacity-20"></div>
-      <div class="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-signal/15 blur-3xl"></div>
-      <div class="absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-tide/20 blur-3xl"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#F0F9F2]/95 via-[#E8F5EC]/85 to-[#DDF3E4]/65"></div>
+      <div class="absolute -top-24 -right-24 h-96 w-96 rounded-full bg-tide/15 blur-3xl"></div>
+      <div class="absolute -bottom-24 -left-24 h-96 w-96 rounded-full bg-mist/80 blur-3xl"></div>
+      <!-- Ondas orgânicas na base do hero -->
+      <svg viewBox="0 0 1440 160" preserveAspectRatio="none" class="absolute inset-x-0 bottom-0 h-20 w-full text-surface sm:h-28">
+        <path fill="#4CAF75" fill-opacity="0.16" d="M0,96 C320,160 640,32 960,96 C1200,144 1360,112 1440,80 L1440,160 L0,160 Z"></path>
+        <path fill="currentColor" d="M0,128 C360,80 720,155 1080,112 C1260,90 1380,110 1440,120 L1440,160 L0,160 Z"></path>
+      </svg>
     </div>
 
     <div class="relative mx-auto max-w-site px-4 sm:px-6 lg:px-8">
-      <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
-        <div class="lg:col-span-7">
-          <div class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-xs font-bold tracking-wide text-signal uppercase backdrop-blur-sm" data-revelar>
-            <span class="h-2 w-2 rounded-full bg-signal"></span>
+      <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 rounded-full border border-tide/30 bg-mist/90 px-4 py-1.5 text-xs font-bold tracking-wide text-ink uppercase shadow-sm" data-revelar>
+            <Icone nome="folha" tamanho={14} class="text-deep" />
             Evolução Sociotécnica dos ITS
           </div>
 
-          <h1 class="mt-6 font-display text-[2.35rem] leading-[1.06] font-extrabold tracking-tight text-balance text-white sm:text-[3.3rem] lg:text-[3.6rem]" data-revelar style="--i:1">
-            Sistemas Inteligentes de Cuidado: <span class="text-signal">IA a serviço do florescimento humano.</span>
+          <h1 class="mt-6 font-display text-[2.3rem] leading-[1.08] font-extrabold tracking-tight text-balance text-reading sm:text-[3.1rem] lg:text-[3.35rem]" data-revelar style="--i:1">
+            Sistemas Inteligentes de Cuidado: <span class="text-deep">IA a serviço do florescimento humano.</span>
           </h1>
 
-          <p class="mt-6 max-w-2xl text-lg leading-relaxed text-foam/90 sm:text-xl" data-revelar style="--i:2">
-            O <strong class="text-white">ICS (Intelligent Care System)</strong> redefine o paradigma da inteligência artificial na educação. Mais do que medir acertos e diagnosticar erros, colocamos o bem-estar socioemocional, a redução de ansiedade e o florescimento de estudantes e educadores no centro da arquitetura pedagógica.
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-text-2" data-revelar style="--i:2">
+            O <strong class="text-ink">ICS (Intelligent Care System)</strong> redefine o paradigma da inteligência artificial na educação. Mais do que medir acertos e diagnosticar erros, colocamos o bem-estar socioemocional, a redução de ansiedade e o florescimento de estudantes e educadores no centro da arquitetura pedagógica.
           </p>
 
           <div class="mt-8 flex flex-wrap items-center gap-4" data-revelar style="--i:3">
-            <a href={rota('arquitetura')} class="inline-flex items-center gap-2 rounded-full bg-signal px-6 py-3.5 text-sm font-bold text-ink transition-all hover:bg-cyan-300 hover:shadow-lg">
+            <a href={rota('arquitetura')} class="inline-flex items-center gap-2 rounded-full bg-deep px-6 py-3.5 text-sm font-bold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-ink hover:shadow-lg">
               Conhecer a Arquitetura <Icone nome="seta" tamanho={16} />
             </a>
-            <a href={rota('contexto')} class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 py-3.5 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white/20">
+            <a href={rota('contexto')} class="inline-flex items-center gap-2 rounded-full border border-deep/35 bg-surface px-6 py-3.5 text-sm font-bold text-ink shadow-sm transition-all hover:border-deep hover:bg-foam">
               Por que o ICS é Necessário? <Icone nome="seta-baixo" tamanho={16} />
             </a>
           </div>
+        </div>
 
-          <div class="mt-10 grid grid-cols-2 gap-6 border-t border-white/15 pt-6 sm:grid-cols-3" data-revelar style="--i:4">
-            <div>
-              <p class="font-display text-2xl font-extrabold text-white tabular-nums sm:text-3xl">P-EDM</p>
-              <p class="rotulo mt-1 text-[0.68rem] text-mist">Mineração Positiva</p>
-            </div>
-            <div>
-              <p class="font-display text-2xl font-extrabold text-signal tabular-nums sm:text-3xl">POLM</p>
-              <p class="rotulo mt-1 text-[0.68rem] text-mist">Painel Aberto & Transparente</p>
-            </div>
-            <div class="col-span-2 sm:col-span-1">
-              <p class="font-display text-2xl font-extrabold text-falta-claro tabular-nums sm:text-3xl">Co-regulação</p>
-              <p class="rotulo mt-1 text-[0.68rem] text-mist">Instrução + Apoio Afetivo</p>
+        <!-- Ilustração representativa principal -->
+        <div class="lg:col-span-6" data-revelar style="--i:2">
+          <div class="relative mx-auto max-w-lg lg:max-w-none">
+            <div class="overflow-hidden rounded-2xl border border-surface/80 bg-[#E8F5EC] shadow-xl">
+              <img
+                src={rota('img/hero-ilustracao.jpg')}
+                alt="Ilustração representando mente humana, coração, folhas e conexões de cuidado inteligente"
+                width="1200"
+                height="900"
+                class="h-auto w-full object-cover"
+              />
             </div>
           </div>
         </div>
+      </div>
 
-        <div class="lg:col-span-5" data-revelar style="--i:2">
-          <div class="relative rounded-2xl border border-white/15 bg-white/[0.08] p-7 text-white shadow-2xl backdrop-blur-md sm:p-9">
-            <div class="flex items-center justify-between border-b border-white/15 pb-5">
-              <div>
-                <p class="text-xs font-bold tracking-widest text-signal uppercase">Manifesto de Missão</p>
-                <h2 class="mt-1 font-display text-xl font-bold text-white">Além da Nota Fria</h2>
-              </div>
-              <span class="flex h-11 w-11 items-center justify-center rounded-lg bg-signal/15 text-signal">
-                <Icone nome="chip" tamanho={22} />
-              </span>
-            </div>
+      <!-- 3 Cards Flutuantes de Pilares-Chave -->
+      <div class="relative z-10 mt-12 grid gap-5 sm:grid-cols-3" data-cascata>
+        <div class="flex items-center gap-4 rounded-2xl border border-line bg-surface p-5 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-lg" data-revelar>
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-mist text-deep">
+            <Icone nome="grafico" tamanho={22} />
+          </span>
+          <div>
+            <p class="font-display text-lg font-extrabold text-ink">P-EDM</p>
+            <p class="text-xs font-medium text-text-2">Mineração Positiva</p>
+          </div>
+        </div>
 
-            <p class="mt-6 text-base leading-relaxed text-foam">
-              "A verdadeira inteligência pedagógica não reside em acelerar a esteira de exercícios até a exaustão. Reside na capacidade sociotécnica de <strong class="text-white">reconhecer a vulnerabilidade humana</strong>, acolher a frustração e construir andaimes para que aprender seja um ato de emancipação e realização."
-            </p>
+        <div class="flex items-center gap-4 rounded-2xl border border-line bg-surface p-5 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-lg" data-revelar>
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-mist text-deep">
+            <Icone nome="escudo" tamanho={22} />
+          </span>
+          <div>
+            <p class="font-display text-lg font-extrabold text-ink">POLM</p>
+            <p class="text-xs font-medium text-text-2">Painel Aberto & Transparente</p>
+          </div>
+        </div>
 
-            <ul class="mt-7 space-y-3 border-t border-white/15 pt-6">
-              <li class="flex items-center gap-3 text-sm text-mist">
-                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-signal/20 text-signal">
-                  <Icone nome="check" tamanho={13} />
-                </span>
-                <span>Florescimento humano (human flourishing) como meta primária</span>
-              </li>
-              <li class="flex items-center gap-3 text-sm text-mist">
-                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-signal/20 text-signal">
-                  <Icone nome="check" tamanho={13} />
-                </span>
-                <span>Apoio direto contra burnout docente e ansiedade discente</span>
-              </li>
-              <li class="flex items-center gap-3 text-sm text-mist">
-                <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-signal/20 text-signal">
-                  <Icone nome="check" tamanho={13} />
-                </span>
-                <span>IA Frugal com respeito estrito à privacidade por design</span>
-              </li>
-            </ul>
-
-            <a href={rota('arquitetura')} class="mt-7 flex items-center justify-between rounded-lg bg-signal px-4 py-3 text-sm font-bold text-ink transition-colors hover:bg-cyan-300">
-              <span>Explorar diagrama técnico completo</span>
-              <Icone nome="seta" tamanho={16} />
-            </a>
+        <div class="flex items-center gap-4 rounded-2xl border border-line bg-surface p-5 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-lg" data-revelar>
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-mist text-deep">
+            <Icone nome="pessoas" tamanho={22} />
+          </span>
+          <div>
+            <p class="font-display text-lg font-extrabold text-ink">Co-regulação</p>
+            <p class="text-xs font-medium text-text-2">Instrução + Apoio Afetivo</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ============ ALÉM DA NOTA FRIA (MANIFESTO DE MISSÃO) ============ -->
+  <section class="bg-surface py-16 sm:py-24" aria-labelledby="titulo-manifesto">
+    <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
+      <div class="grid items-center gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-4" data-revelar>
+          <div class="h-1 w-12 rounded-full bg-deep"></div>
+          <p class="mt-4 text-xs font-bold tracking-widest text-deep uppercase">Manifesto de Missão</p>
+          <h2 id="titulo-manifesto" class="mt-2 font-display text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
+            Além da Nota Fria
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-text-2">
+            "A verdadeira inteligência pedagógica não reside em acelerar a esteira de exercícios até a exaustão. Reside na capacidade sociotécnica de <strong class="text-ink">reconhecer a vulnerabilidade humana</strong>, acolher a frustração e construir andaimes para que aprender seja um ato de emancipação e realização."
+          </p>
+          <a href={rota('arquitetura')} class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-deep hover:text-ink hover:underline">
+            Explorar diagrama técnico completo <Icone nome="seta" tamanho={16} />
+          </a>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-3 lg:col-span-8" data-cascata>
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-surface p-6 text-center shadow-card transition-all hover:-translate-y-1 hover:border-tide" data-revelar>
+            <div class="relative flex h-20 w-24 items-center justify-center rounded-full bg-foam">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-mist text-deep">
+                <Icone nome="coracao" tamanho={24} />
+              </span>
+            </div>
+            <h3 class="mt-5 font-display text-base font-bold text-ink">Bem-estar em foco</h3>
+            <p class="mt-2 text-sm leading-relaxed text-text-2">
+              Florescimento humano (human flourishing) como meta primária
+            </p>
+          </article>
+
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-surface p-6 text-center shadow-card transition-all hover:-translate-y-1 hover:border-tide" data-revelar>
+            <div class="relative flex h-20 w-24 items-center justify-center rounded-full bg-foam">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-mist text-deep">
+                <Icone nome="professor" tamanho={24} />
+              </span>
+            </div>
+            <h3 class="mt-5 font-display text-base font-bold text-ink">Educação mais humana</h3>
+            <p class="mt-2 text-sm leading-relaxed text-text-2">
+              Apoio direto contra burnout docente e ansiedade discente
+            </p>
+          </article>
+
+          <article class="flex flex-col items-center rounded-2xl border border-line bg-surface p-6 text-center shadow-card transition-all hover:-translate-y-1 hover:border-tide" data-revelar>
+            <div class="relative flex h-20 w-24 items-center justify-center rounded-full bg-foam">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-mist text-deep">
+                <Icone nome="balanca" tamanho={24} />
+              </span>
+            </div>
+            <h3 class="mt-5 font-display text-base font-bold text-ink">Com ética e frugalidade</h3>
+            <p class="mt-2 text-sm leading-relaxed text-text-2">
+              IA Frugal com respeito estrito à privacidade por design
+            </p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ COMPARATIVO: ITS TRADICIONAL vs ICS ============ -->
-  <section class="bg-nevoa py-16 sm:py-24" aria-labelledby="titulo-comparativo">
+  <section class="border-y border-line bg-nevoa py-16 sm:py-24" aria-labelledby="titulo-comparativo">
     <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
       <Secao
         rotulo="Mudança Paradigmática"
@@ -198,23 +250,23 @@ const comparativo = [
       <div class="mt-12 overflow-x-auto rounded-2xl border border-line bg-surface shadow-card" data-revelar>
         <table class="w-full min-w-[42rem] text-left text-sm">
           <thead>
-            <tr class="border-b border-line bg-ink text-white">
-              <th scope="col" class="px-6 py-4 font-display text-sm font-bold">Dimensão de Análise</th>
-              <th scope="col" class="px-6 py-4 font-display text-sm font-bold text-falta-claro">ITS Tradicional (Legado)</th>
-              <th scope="col" class="px-6 py-4 font-display text-sm font-bold text-signal">ICS · Sistema Inteligente de Cuidado</th>
+            <tr class="border-b border-line bg-foam text-ink">
+              <th scope="col" class="px-6 py-4 font-display text-sm font-bold text-ink">Dimensão de Análise</th>
+              <th scope="col" class="px-6 py-4 font-display text-sm font-bold text-text-2">ITS Tradicional (Legado)</th>
+              <th scope="col" class="px-6 py-4 font-display text-sm font-bold text-deep">ICS · Sistema Inteligente de Cuidado</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-line text-text-2">
             {
               comparativo.map((row, i) => (
-                <tr class={i % 2 === 0 ? 'bg-surface' : 'bg-nevoa/40'}>
+                <tr class={i % 2 === 0 ? 'bg-surface' : 'bg-foam/40'}>
                   <td class="px-6 py-4 font-semibold text-ink">{row.aspecto}</td>
-                  <td class="px-6 py-4 text-text-3">
-                    <span class="mr-2 inline-block rounded-md bg-falta/10 px-2 py-0.5 text-xs font-bold text-falta">Limitado</span>
+                  <td class="px-6 py-4 text-text-2">
+                    <span class="mr-2 inline-block rounded-md bg-falta-claro px-2 py-0.5 text-xs font-bold text-falta">Limitado</span>
                     {row.its}
                   </td>
-                  <td class="bg-foam/25 px-6 py-4 font-medium text-ink">
-                    <span class="mr-2 inline-block rounded-md bg-deep/10 px-2 py-0.5 text-xs font-bold text-deep">Inovação ICS</span>
+                  <td class="bg-foam/50 px-6 py-4 font-medium text-reading">
+                    <span class="mr-2 inline-block rounded-md bg-mist px-2 py-0.5 text-xs font-bold text-ink">Inovação ICS</span>
                     {row.ics}
                   </td>
                 </tr>
@@ -225,7 +277,7 @@ const comparativo = [
       </div>
 
       <div class="mt-8 text-center" data-revelar>
-        <a href={rota('contexto')} class="inline-flex items-center gap-2 font-bold text-deep hover:underline">
+        <a href={rota('contexto')} class="inline-flex items-center gap-2 font-bold text-deep hover:text-ink hover:underline">
           Ler aprofundamento sobre a Crise de Bem-Estar e a Teoria JD-R <Icone nome="seta" tamanho={16} />
         </a>
       </div>
@@ -233,21 +285,20 @@ const comparativo = [
   </section>
 
   <!-- ============ ARQUITETURA: 4 PILARES ============ -->
-  <section id="arquitetura" class="bg-ink py-20 text-white sm:py-28" aria-labelledby="titulo-arq-home">
+  <section id="arquitetura" class="bg-surface py-20 sm:py-28" aria-labelledby="titulo-arq-home">
     <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
         <Secao
           rotulo="Engenharia do Cuidado"
           titulo="Os 4 Pilares da Arquitetura do ICS"
           id="titulo-arq-home"
-          escuro
         >
-          <p class="mt-4 max-w-2xl text-lg text-mist">
+          <p class="mt-4 max-w-2xl text-lg text-text-2">
             Como o sistema equilibra a precisão do acompanhamento curricular com a regulação afetiva em tempo real.
           </p>
         </Secao>
 
-        <a href={rota('arquitetura')} class="inline-flex shrink-0 items-center gap-2 rounded-full bg-signal px-5 py-2.5 text-sm font-bold text-ink transition-colors hover:bg-cyan-300">
+        <a href={rota('arquitetura')} class="inline-flex shrink-0 items-center gap-2 rounded-full bg-deep px-5 py-2.5 text-sm font-bold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-ink">
           Ver Documentação Técnica <Icone nome="seta" tamanho={16} />
         </a>
       </div>
@@ -255,21 +306,21 @@ const comparativo = [
       <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-cascata>
         {
           pilaresArquitetura.map((p) => (
-            <article class="group relative flex flex-col justify-between rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-signal/50 hover:bg-white/[0.08]" data-revelar>
+            <article class="group relative flex flex-col justify-between rounded-2xl border border-line bg-foam/50 p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-tide hover:bg-surface hover:shadow-lg" data-revelar>
               <div>
                 <div class="flex items-center justify-between">
-                  <span class="font-tech text-xs font-bold tracking-widest text-signal">{p.num}</span>
-                  <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/10 text-cyan-300 transition-colors group-hover:bg-signal group-hover:text-ink">
+                  <span class="font-tech text-xs font-bold tracking-widest text-deep">{p.num}</span>
+                  <span class="flex h-10 w-10 items-center justify-center rounded-full bg-mist text-deep transition-colors group-hover:bg-deep group-hover:text-white">
                     <Icone nome={p.icone} tamanho={18} />
                   </span>
                 </div>
-                <p class="mt-4 text-xs font-bold tracking-wider text-mist uppercase">{p.termo}</p>
-                <h3 class="mt-1 font-display text-lg font-bold text-white group-hover:text-signal">{p.nome}</h3>
-                <p class="mt-3 text-sm leading-relaxed text-foam/80">{p.resumo}</p>
+                <p class="mt-4 text-xs font-bold tracking-wider text-text-2 uppercase">{p.termo}</p>
+                <h3 class="mt-1 font-display text-lg font-bold text-ink">{p.nome}</h3>
+                <p class="mt-3 text-sm leading-relaxed text-text-2">{p.resumo}</p>
               </div>
 
-              <div class="mt-6 border-t border-white/10 pt-4">
-                <span class="inline-block rounded-md bg-signal/15 px-2.5 py-1 font-tech text-xs font-semibold text-signal">
+              <div class="mt-6 border-t border-line pt-4">
+                <span class="inline-block rounded-full bg-surface px-3 py-1 font-tech text-xs font-semibold text-ink shadow-sm">
                   {p.destaque}
                 </span>
               </div>
@@ -279,30 +330,30 @@ const comparativo = [
       </div>
 
       <!-- Loop de Co-regulação Visual -->
-      <div class="mt-12 rounded-2xl border border-white/15 bg-deep/30 p-8 backdrop-blur-md sm:p-10" data-revelar>
+      <div class="mt-12 rounded-2xl border border-line bg-nevoa p-8 shadow-card sm:p-10" data-revelar>
         <div class="grid items-center gap-8 lg:grid-cols-12">
           <div class="lg:col-span-5">
-            <span class="rotulo text-cyan-300">Destaque da Arquitetura</span>
-            <h3 class="mt-2 font-display text-2xl font-bold text-white sm:text-3xl">Mecanismo de Co-Regulação Dinâmica</h3>
-            <p class="mt-4 text-sm leading-relaxed text-mist sm:text-base">
-              Ao contrário do modelo convencional que apenas sobe a dificuldade diante de acertos ou repete exercícios no erro, o ICS promove a negociação contínua entre <strong class="text-white">exigência pedagógica</strong> e <strong class="text-white">suporte afetivo</strong>. Se o estresse atinge níveis críticos, o Agente Positivo assume temporariamente a condução para restaurar a autoeficácia do estudante.
+            <span class="rotulo text-deep">Destaque da Arquitetura</span>
+            <h3 class="mt-2 font-display text-2xl font-bold text-ink sm:text-3xl">Mecanismo de Co-Regulação Dinâmica</h3>
+            <p class="mt-4 text-sm leading-relaxed text-text-2 sm:text-base">
+              Ao contrário do modelo convencional que apenas sobe a dificuldade diante de acertos ou repete exercícios no erro, o ICS promove a negociação contínua entre <strong class="text-ink">exigência pedagógica</strong> e <strong class="text-ink">suporte afetivo</strong>. Se o estresse atinge níveis críticos, o Agente Positivo assume temporariamente a condução para restaurar a autoeficácia do estudante.
             </p>
           </div>
           <div class="grid gap-4 sm:grid-cols-3 lg:col-span-7">
-            <div class="rounded-xl border border-white/10 bg-white/[0.06] p-5 text-center">
-              <span class="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-signal font-bold text-ink">1</span>
-              <h4 class="font-display font-bold text-white">Agente Pedagógico</h4>
-              <p class="mt-1.5 text-xs leading-relaxed text-mist">Fornece andaimes cognitivos, passos instrucionais e desafios adaptativos.</p>
+            <div class="rounded-xl border border-line bg-surface p-5 text-center shadow-sm">
+              <span class="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-deep font-bold text-white">1</span>
+              <h4 class="font-display font-bold text-ink">Agente Pedagógico</h4>
+              <p class="mt-1.5 text-xs leading-relaxed text-text-2">Fornece andaimes cognitivos, passos instrucionais e desafios adaptativos.</p>
             </div>
-            <div class="rounded-xl border border-white/10 bg-white/[0.06] p-5 text-center">
-              <span class="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-falta-claro font-bold text-ink">2</span>
-              <h4 class="font-display font-bold text-white">Agente Positivo</h4>
-              <p class="mt-1.5 text-xs leading-relaxed text-mist">Monitora estresse, valida sentimentos e sugere pausas restaurativas.</p>
+            <div class="rounded-xl border border-line bg-surface p-5 text-center shadow-sm">
+              <span class="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-tide font-bold text-white">2</span>
+              <h4 class="font-display font-bold text-ink">Agente Positivo</h4>
+              <p class="mt-1.5 text-xs leading-relaxed text-text-2">Monitora estresse, valida sentimentos e sugere pausas restaurativas.</p>
             </div>
-            <div class="rounded-xl border border-white/10 bg-white/[0.06] p-5 text-center">
-              <span class="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-cyan-300 font-bold text-ink">3</span>
-              <h4 class="font-display font-bold text-white">Painel POLM</h4>
-              <p class="mt-1.5 text-xs leading-relaxed text-mist">Espelho visual onde o aluno visualiza seu estado de fluxo e suas conquistas.</p>
+            <div class="rounded-xl border border-line bg-surface p-5 text-center shadow-sm">
+              <span class="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-ink font-bold text-white">3</span>
+              <h4 class="font-display font-bold text-ink">Painel POLM</h4>
+              <p class="mt-1.5 text-xs leading-relaxed text-text-2">Espelho visual onde o aluno visualiza seu estado de fluxo e suas conquistas.</p>
             </div>
           </div>
         </div>
@@ -310,25 +361,40 @@ const comparativo = [
     </div>
   </section>
 
-  <!-- ============ BENEFÍCIOS PRÁTICOS ============ -->
-  <section id="beneficios" class="bg-surface py-20 sm:py-28" aria-labelledby="titulo-beneficios">
+  <!-- ============ BENEFÍCIOS PRÁTICOS COM IMAGEM REPRESENTATIVA ============ -->
+  <section id="beneficios" class="border-y border-line bg-nevoa py-20 sm:py-28" aria-labelledby="titulo-beneficios">
     <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
-      <Secao
-        rotulo="Impacto Concreto"
-        titulo="Aplicações e Benefícios Práticos"
-        id="titulo-beneficios"
-        centro
-      >
-        <p class="mx-auto mt-4 max-w-2xl text-lg text-text-2">
-          O cuidado inteligente atua nas duas pontas essenciais do ecossistema educacional: protegendo quem aprende e empoderando quem ensina.
-        </p>
-      </Secao>
+      <div class="grid items-center gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-6">
+          <Secao
+            rotulo="Impacto Concreto"
+            titulo="Aplicações e Benefícios Práticos"
+            id="titulo-beneficios"
+          >
+            <p class="mt-4 max-w-xl text-lg text-text-2">
+              O cuidado inteligente atua nas duas pontas essenciais do ecossistema educacional: protegendo quem aprende e empoderando quem ensina.
+            </p>
+          </Secao>
+        </div>
+        <div class="lg:col-span-6" data-revelar>
+          <div class="overflow-hidden rounded-2xl border border-line bg-surface shadow-card">
+            <img
+              src={rota('img/educacao-humana.jpg')}
+              alt="Educador e estudantes colaborando em ambiente tranquilo e acolhedor"
+              width="1280"
+              height="720"
+              loading="lazy"
+              class="h-56 w-full object-cover sm:h-64"
+            />
+          </div>
+        </div>
+      </div>
 
-      <div class="mt-14 grid gap-8 md:grid-cols-2">
+      <div class="mt-12 grid gap-8 md:grid-cols-2">
         <!-- Benefícios Estudantes -->
-        <div class="rounded-2xl border border-line bg-nevoa p-8 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-card sm:p-10" data-revelar>
+        <div class="rounded-2xl border border-line bg-surface p-8 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg sm:p-10" data-revelar>
           <div class="flex items-center gap-4">
-            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-deep text-signal">
+            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-mist text-deep">
               <Icone nome="pessoas" tamanho={24} />
             </span>
             <div>
@@ -360,13 +426,13 @@ const comparativo = [
         </div>
 
         <!-- Benefícios Educadores -->
-        <div class="rounded-2xl border border-line bg-nevoa p-8 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-card sm:p-10" data-revelar style="--i:1">
+        <div class="rounded-2xl border border-line bg-surface p-8 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg sm:p-10" data-revelar style="--i:1">
           <div class="flex items-center gap-4">
-            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-ink text-signal">
+            <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-mist text-ink">
               <Icone nome="professor" tamanho={24} />
             </span>
             <div>
-              <p class="rotulo text-tide">Para Educadores</p>
+              <p class="rotulo text-deep">Para Educadores</p>
               <h3 class="font-display text-2xl font-bold text-ink">Tempo Resgatado para a Conexão Humana</h3>
             </div>
           </div>
@@ -397,68 +463,75 @@ const comparativo = [
   </section>
 
   <!-- ============ DIRETRIZES ÉTICAS ============ -->
-  <section id="etica" class="bg-ink py-20 text-white sm:py-28" aria-labelledby="titulo-etica-home">
+  <section id="etica" class="bg-surface py-20 sm:py-28" aria-labelledby="titulo-etica-home">
     <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
       <Secao
         rotulo="Governança & Valores"
         titulo="Diretrizes Éticas e Princípios de Design"
         id="titulo-etica-home"
-        escuro
         centro
       >
-        <p class="mx-auto mt-4 max-w-2xl text-lg text-mist">
+        <p class="mx-auto mt-4 max-w-2xl text-lg text-text-2">
           A inteligência artificial aplicada ao cuidado exige salvaguardas rigorosas contra abusos, vigilância punitiva ou desumanização.
         </p>
       </Secao>
 
       <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-cascata>
-        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-signal/50 hover:bg-white/[0.07]" data-revelar>
+        <div class="rounded-2xl border border-line bg-foam/50 p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-tide hover:bg-surface hover:shadow-lg" data-revelar>
           <div class="flex items-center justify-between">
-            <span class="font-tech text-xs font-bold tracking-widest text-signal uppercase">Princípio 01</span>
-            <Icone nome="escudo" tamanho={18} class="text-cyan-300" />
+            <span class="font-tech text-xs font-bold tracking-widest text-deep uppercase">Princípio 01</span>
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-mist text-deep">
+              <Icone nome="coracao" tamanho={16} />
+            </span>
           </div>
-          <h3 class="mt-3 font-display text-lg font-bold text-white">Bem-Estar como Fim Primário</h3>
-          <p class="mt-3 text-sm leading-relaxed text-mist">
+          <h3 class="mt-4 font-display text-lg font-bold text-ink">Bem-Estar como Fim Primário</h3>
+          <p class="mt-3 text-sm leading-relaxed text-text-2">
             O bem-estar e o florescimento não são tratados como subprodutos para elevar notas, mas como a teleologia central do sistema.
           </p>
         </div>
 
-        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-signal/50 hover:bg-white/[0.07]" data-revelar>
+        <div class="rounded-2xl border border-line bg-foam/50 p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-tide hover:bg-surface hover:shadow-lg" data-revelar>
           <div class="flex items-center justify-between">
-            <span class="font-tech text-xs font-bold tracking-widest text-signal uppercase">Princípio 02</span>
-            <Icone nome="escudo" tamanho={18} class="text-cyan-300" />
+            <span class="font-tech text-xs font-bold tracking-widest text-deep uppercase">Princípio 02</span>
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-mist text-deep">
+              <Icone nome="escudo" tamanho={16} />
+            </span>
           </div>
-          <h3 class="mt-3 font-display text-lg font-bold text-white">Privacidade por Design</h3>
-          <p class="mt-3 text-sm leading-relaxed text-mist">
+          <h3 class="mt-4 font-display text-lg font-bold text-ink">Privacidade por Design</h3>
+          <p class="mt-3 text-sm leading-relaxed text-text-2">
             Coleta estritamente minimalista de dados sensíveis, consentimento transparente e criptografia robusta para impedir exposições indevidas.
           </p>
         </div>
 
-        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-signal/50 hover:bg-white/[0.07]" data-revelar>
+        <div class="rounded-2xl border border-line bg-foam/50 p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-tide hover:bg-surface hover:shadow-lg" data-revelar>
           <div class="flex items-center justify-between">
-            <span class="font-tech text-xs font-bold tracking-widest text-signal uppercase">Princípio 03</span>
-            <Icone nome="escudo" tamanho={18} class="text-cyan-300" />
+            <span class="font-tech text-xs font-bold tracking-widest text-deep uppercase">Princípio 03</span>
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-mist text-deep">
+              <Icone nome="balanca" tamanho={16} />
+            </span>
           </div>
-          <h3 class="mt-3 font-display text-lg font-bold text-white">Agência Compartilhada</h3>
-          <p class="mt-3 text-sm leading-relaxed text-mist">
+          <h3 class="mt-4 font-display text-lg font-bold text-ink">Agência Compartilhada</h3>
+          <p class="mt-3 text-sm leading-relaxed text-text-2">
             A IA atua como colaboradora e parceira reflexiva, repudiando vigilância panóptica, punições automáticas ou dependência afetiva artificial.
           </p>
         </div>
 
-        <div class="rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-signal/50 hover:bg-white/[0.07]" data-revelar>
+        <div class="rounded-2xl border border-line bg-foam/50 p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-tide hover:bg-surface hover:shadow-lg" data-revelar>
           <div class="flex items-center justify-between">
-            <span class="font-tech text-xs font-bold tracking-widest text-signal uppercase">Princípio 04</span>
-            <Icone nome="escudo" tamanho={18} class="text-cyan-300" />
+            <span class="font-tech text-xs font-bold tracking-widest text-deep uppercase">Princípio 04</span>
+            <span class="flex h-9 w-9 items-center justify-center rounded-full bg-mist text-deep">
+              <Icone nome="folha" tamanho={16} />
+            </span>
           </div>
-          <h3 class="mt-3 font-display text-lg font-bold text-white">IA Frugal & Offline-First</h3>
-          <p class="mt-3 text-sm leading-relaxed text-mist">
+          <h3 class="mt-4 font-display text-lg font-bold text-ink">IA Frugal & Offline-First</h3>
+          <p class="mt-3 text-sm leading-relaxed text-text-2">
             Modelos eficientes e leves capazes de operar em escolas com conexões intermitentes ou hardware modesto, garantindo equidade de acesso.
           </p>
         </div>
       </div>
 
       <div class="mt-12 text-center" data-revelar>
-        <a href={rota('etica')} class="inline-flex items-center gap-2 rounded-full bg-signal px-6 py-3 text-sm font-bold text-ink transition-colors hover:bg-cyan-300">
+        <a href={rota('etica')} class="inline-flex items-center gap-2 rounded-full bg-deep px-6 py-3 text-sm font-bold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-ink">
           Explorar Detalhes Éticos e Governança <Icone nome="seta" tamanho={16} />
         </a>
       </div>
@@ -466,16 +539,9 @@ const comparativo = [
   </section>
 
   <!-- ============ CONTATO ============ -->
-  <section class="bg-nevoa py-16 sm:py-24" aria-label="Fale conosco">
+  <section class="border-t border-line bg-nevoa py-16 sm:py-24" aria-label="Fale conosco">
     <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
       <Contato />
     </div>
   </section>
 </Base>
-
-<style>
-  .hero-grade {
-    background-image: radial-gradient(rgb(161 233 248 / 0.25) 1px, transparent 1px);
-    background-size: 28px 28px;
-  }
-</style>

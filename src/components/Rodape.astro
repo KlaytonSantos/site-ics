@@ -26,8 +26,8 @@ const logos = [
 ] as const;
 ---
 
-<footer class="relative overflow-hidden bg-ink text-white">
-  <div class="border-b border-white/10 bg-surface text-ink">
+<footer class="relative overflow-hidden border-t border-line bg-foam text-reading">
+  <div class="border-b border-line bg-surface">
     <div
       class="mx-auto flex max-w-site flex-wrap items-center gap-x-10 gap-y-4 px-4 py-6 sm:px-6 lg:px-8"
     >
@@ -50,37 +50,28 @@ const logos = [
     </div>
   </div>
 
-  <svg
-    viewBox="0 0 48 48"
-    class="pointer-events-none absolute -right-24 -bottom-32 h-96 w-96 opacity-[0.07]"
-    aria-hidden="true"
-  >
-    <path d="M0 0a32 32 0 0 0 32 32V21A21 21 0 0 1 11 0Z" fill="#13c9ee"></path>
-    <path d="M16 48a32 32 0 0 1 32-32v11a21 21 0 0 0-21 21Z" fill="#13c9ee"></path>
-  </svg>
-
   <div class="relative mx-auto grid max-w-site gap-10 px-4 py-14 sm:px-6 md:grid-cols-12 lg:px-8">
     <div class="md:col-span-4">
-      <Marca class="[&_.ponto]:text-white [&_.text-deep]:text-cyan-400" />
-      <p class="mt-4 max-w-xs text-sm text-mist">
+      <Marca />
+      <p class="mt-4 max-w-xs text-sm leading-relaxed text-text-2">
         {rodape.resumo}
       </p>
     </div>
 
     <nav aria-label={r.navegacao} class="md:col-span-2">
-      <p class="rotulo text-cyan-300">{r.navegar}</p>
-      <ul class="mt-4 space-y-2 text-sm">
+      <p class="rotulo text-ink">{r.navegar}</p>
+      <ul class="mt-4 space-y-2.5 text-sm">
         {
           navegacao.itens.map((n) => (
             <li>
-              <a href={rota(n.caminho)} class="text-foam hover:text-white hover:underline">
+              <a href={rota(n.caminho)} class="font-medium text-text-2 transition-colors hover:text-deep hover:underline">
                 {n.rotulo}
               </a>
             </li>
           ))
         }
         <li>
-          <a href={rota(navegacao.contato.caminho)} class="text-foam hover:text-white hover:underline">
+          <a href={rota(navegacao.contato.caminho)} class="font-semibold text-deep hover:underline">
             {navegacao.contato.rotulo}
           </a>
         </li>
@@ -88,11 +79,11 @@ const logos = [
     </nav>
 
     <div class="md:col-span-3">
-      <p class="rotulo text-cyan-300">{r.contato}</p>
-      <p class="mt-4 text-sm leading-relaxed text-mist">{site.endereco}</p>
+      <p class="rotulo text-ink">{r.contato}</p>
+      <p class="mt-4 text-sm leading-relaxed text-text-2">{site.endereco}</p>
       <a
         href={rota(navegacao.contato.caminho)}
-        class="mt-4 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-signal hover:text-ink"
+        class="mt-4 inline-flex items-center gap-2 rounded-full bg-deep px-4 py-2 text-xs font-bold text-white transition-colors hover:bg-ink"
       >
         {r.faleConosco}
         <Icone nome="seta" tamanho={14} />
@@ -100,14 +91,14 @@ const logos = [
     </div>
 
     <div class="md:col-span-3">
-      <p class="rotulo text-cyan-300">{r.estaPagina}</p>
-      <div class="mt-4 space-y-3 text-sm text-mist">
+      <p class="rotulo text-ink">{r.estaPagina}</p>
+      <div class="mt-4 space-y-3 text-sm text-text-2">
         <p data-peso-bloco hidden>
-          {r.pesoAntes} <strong data-peso data-unidade={r.pesoUnidade} class="font-tech text-base text-white">{r.pesoMarcador}</strong> {r.pesoDepois}
+          {r.pesoAntes} <strong data-peso data-unidade={r.pesoUnidade} class="font-tech text-base text-ink">{r.pesoMarcador}</strong> {r.pesoDepois}
         </p>
         <p class="flex gap-2">
           <span
-            class="pulso mt-1.5 h-2 w-2 shrink-0 rounded-full bg-signal in-data-desconectado:bg-falta-claro"
+            class="pulso mt-1.5 h-2 w-2 shrink-0 rounded-full bg-deep in-data-desconectado:bg-falta"
             aria-hidden="true"></span>
           <span data-offline data-conectado={r.offlineConectado} data-sem-rede={r.offlineSemRede}>{r.offlineInicial}</span>
         </p>
@@ -115,14 +106,14 @@ const logos = [
     </div>
   </div>
 
-  <div class="relative border-t border-white/10">
+  <div class="relative border-t border-line bg-surface/60">
     <div
-      class="mx-auto flex max-w-site flex-wrap justify-between gap-3 px-4 py-5 text-xs text-mist sm:px-6 lg:px-8"
+      class="mx-auto flex max-w-site flex-wrap justify-between gap-3 px-4 py-5 text-xs text-text-2 sm:px-6 lg:px-8"
     >
       <p>
         {rodape.creditos}
       </p>
-      <p>{preencher(rodape.direitos, { ano: new Date().getFullYear(), site: site.nome })}</p>
+      <p class="font-semibold text-ink">{preencher(rodape.direitos, { ano: new Date().getFullYear(), site: site.nome })}</p>
     </div>
   </div>
 </footer>

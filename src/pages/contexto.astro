@@ -43,27 +43,40 @@ const limitacoes = [
 
 <Base titulo="Por que o ICS é Necessário? · O Contexto e o Problema" secao="contexto">
   <!-- ABERTURA -->
-  <section class="border-b border-line bg-surface pt-12 pb-16 sm:pt-16 sm:pb-24">
+  <section class="border-b border-line bg-gradient-to-b from-foam to-surface pt-12 pb-16 sm:pt-16 sm:pb-24">
     <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
-        <p class="rotulo inline-flex items-center gap-2 text-falta" data-revelar>
-          <span class="h-2 w-2 rounded-full bg-falta"></span>
-          O Contexto e o Problema
-        </p>
-        <h1 class="mt-4 font-display text-4xl leading-[1.08] font-extrabold text-ink sm:text-5xl" data-revelar style="--i:1">
-          A Crise de Bem-Estar e os Limites da Tutoria Tradicional
-        </h1>
-        <p class="mt-6 text-lg leading-relaxed text-text-2 sm:text-xl" data-revelar style="--i:2">
-          Nas últimas décadas, a inteligência artificial na educação focou quase que exclusivamente em aumentar a eficiência cognitiva de notas. O resultado foi um ambiente de alta cobrança, desengajamento e esgotamento mental generalizado.
-        </p>
+      <div class="grid items-center gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <p class="rotulo inline-flex items-center gap-2 rounded-full bg-mist/80 px-3 py-1 text-ink" data-revelar>
+            <span class="h-1.5 w-1.5 rounded-full bg-deep"></span>
+            O Contexto e o Problema
+          </p>
+          <h1 class="mt-4 font-display text-4xl leading-[1.08] font-extrabold text-ink sm:text-5xl" data-revelar style="--i:1">
+            A Crise de Bem-Estar e os Limites da Tutoria Tradicional
+          </h1>
+          <p class="mt-6 text-lg leading-relaxed text-text-2 sm:text-xl" data-revelar style="--i:2">
+            Nas últimas décadas, a inteligência artificial na educação focou quase que exclusivamente em aumentar a eficiência cognitiva de notas. O resultado foi um ambiente de alta cobrança, desengajamento e esgotamento mental generalizado.
+          </p>
+        </div>
+        <div class="lg:col-span-5" data-revelar style="--i:2">
+          <div class="overflow-hidden rounded-2xl border border-line bg-surface shadow-card">
+            <img
+              src={rota('img/hero-ilustracao.jpg')}
+              alt="Ilustração representando mente humana, bem-estar emocional e equilíbrio educacional"
+              width="1200"
+              height="900"
+              class="h-64 w-full object-cover sm:h-72"
+            />
+          </div>
+        </div>
       </div>
 
       <!-- DADOS DA CRISE PÓS-PANDEMIA -->
       <div class="mt-14 grid gap-6 sm:grid-cols-3" data-cascata>
         {
           dadosCrise.map((d) => (
-            <div class="rounded-2xl border border-line bg-nevoa p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-card sm:p-8" data-revelar>
-              <p class="font-display text-4xl font-extrabold text-falta tabular-nums sm:text-5xl">{d.valor}</p>
+            <div class="rounded-2xl border border-line bg-surface p-6 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-lg sm:p-8" data-revelar>
+              <p class="font-display text-4xl font-extrabold text-deep tabular-nums sm:text-5xl">{d.valor}</p>
               <h3 class="mt-3 font-display text-lg font-bold text-ink">{d.titulo}</h3>
               <p class="mt-2 text-sm leading-relaxed text-text-2">{d.descricao}</p>
             </div>
@@ -90,11 +103,11 @@ const limitacoes = [
           limitacoes.map((l, i) => (
             <article class="flex flex-col justify-between rounded-2xl border border-line bg-surface p-6 shadow-card sm:p-8" data-revelar>
               <div>
-                <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-falta/10 font-tech text-sm font-bold text-falta">
+                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-mist font-tech text-sm font-bold text-ink">
                   0{i + 1}
                 </span>
                 <h3 class="mt-4 font-display text-xl font-bold text-ink">{l.titulo}</h3>
-                <div class="mt-4 rounded-lg border-l-4 border-falta bg-nevoa/60 p-3.5 text-xs leading-relaxed text-text-2">
+                <div class="mt-4 rounded-lg border-l-4 border-tide bg-foam p-3.5 text-xs leading-relaxed text-text-2">
                   <strong class="text-ink">O Enfoque Tradicional:</strong> {l.problema}
                 </div>
                 <p class="mt-4 text-sm leading-relaxed text-text-2">
@@ -109,37 +122,36 @@ const limitacoes = [
   </section>
 
   <!-- TEORIA DAS DEMANDAS E RECURSOS DE ESTUDO (JD-R EDUCACIONAL) -->
-  <section class="bg-ink py-20 text-white sm:py-28">
+  <section class="border-t border-line bg-surface py-20 sm:py-28">
     <div class="mx-auto max-w-site px-4 sm:px-6 lg:px-8">
       <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <div class="lg:col-span-6">
           <Secao
             rotulo="Fundamentação Teórica"
             titulo="Teoria das Demandas e Recursos de Estudo (JD-R Educacional)"
-            escuro
           >
-            <p class="mt-4 text-base leading-relaxed text-mist sm:text-lg">
-              Adaptada da psicologia organizacional de Bakker & Demerouti para a educação, a <strong class="text-white">Teoria de Demandas e Recursos de Estudo</strong> explica que o processo de aprendizagem envolve duas forças dinâmicas:
+            <p class="mt-4 text-base leading-relaxed text-text-2 sm:text-lg">
+              Adaptada da psicologia organizacional de Bakker & Demerouti para a educação, a <strong class="text-ink">Teoria de Demandas e Recursos de Estudo</strong> explica que o processo de aprendizagem envolve duas forças dinâmicas:
             </p>
           </Secao>
 
           <div class="mt-8 space-y-5">
-            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5">
+            <div class="rounded-2xl border border-line bg-foam/60 p-5">
               <div class="flex items-center gap-3">
-                <span class="h-3 w-3 rounded-full bg-falta-claro"></span>
-                <h3 class="font-display text-lg font-bold text-white">Demandas de Estudo (Exigências)</h3>
+                <span class="h-3 w-3 rounded-full bg-falta"></span>
+                <h3 class="font-display text-lg font-bold text-ink">Demandas de Estudo (Exigências)</h3>
               </div>
-              <p class="mt-2 text-sm leading-relaxed text-mist">
+              <p class="mt-2 text-sm leading-relaxed text-text-2">
                 Prazos rígidos, complexidade de problemas, pressão por notas e ritmo acelerado. Isoladas, consomem energia psicológica e causam exaustão.
               </p>
             </div>
 
-            <div class="rounded-xl border border-white/10 bg-white/[0.04] p-5">
+            <div class="rounded-2xl border border-line bg-foam/60 p-5">
               <div class="flex items-center gap-3">
-                <span class="h-3 w-3 rounded-full bg-signal"></span>
-                <h3 class="font-display text-lg font-bold text-white">Recursos de Estudo (Apoio & Cuidado)</h3>
+                <span class="h-3 w-3 rounded-full bg-deep"></span>
+                <h3 class="font-display text-lg font-bold text-ink">Recursos de Estudo (Apoio & Cuidado)</h3>
               </div>
-              <p class="mt-2 text-sm leading-relaxed text-mist">
+              <p class="mt-2 text-sm leading-relaxed text-text-2">
                 Feedback encorajador, andaimes progressivos, autonomia decisória, regulação afetiva e conexão humana. Convertem esforço em engajamento e florescimento.
               </p>
             </div>
@@ -147,45 +159,45 @@ const limitacoes = [
         </div>
 
         <div class="lg:col-span-6" data-revelar>
-          <div class="rounded-2xl border border-white/15 bg-deep/35 p-8 backdrop-blur-md sm:p-10">
-            <p class="rotulo text-cyan-300">O Diagnóstico do Equilíbrio</p>
-            <h3 class="mt-2 font-display text-2xl font-bold text-white">Como o ICS Restaura a Balança</h3>
+          <div class="rounded-2xl border border-line bg-nevoa p-8 shadow-card sm:p-10">
+            <p class="rotulo text-deep">O Diagnóstico do Equilíbrio</p>
+            <h3 class="mt-2 font-display text-2xl font-bold text-ink">Como o ICS Restaura a Balança</h3>
 
             <div class="mt-8 space-y-6">
               <!-- Cenário 1: Sem ICS -->
-              <div class="rounded-xl border border-falta/30 bg-falta/15 p-5">
+              <div class="rounded-xl border border-line bg-surface p-5 shadow-sm">
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span class="text-xs font-bold tracking-wider text-falta-claro uppercase">Cenário ITS Tradicional</span>
-                  <span class="font-tech text-xs text-falta-claro">Alta Demanda + Baixo Recurso</span>
+                  <span class="text-xs font-bold tracking-wider text-falta uppercase">Cenário ITS Tradicional</span>
+                  <span class="font-tech text-xs text-text-2">Alta Demanda + Baixo Recurso</span>
                 </div>
                 <div class="mt-3 flex items-center gap-2">
-                  <div class="h-2.5 flex-1 rounded-full bg-falta"></div>
-                  <div class="h-2.5 w-1/5 rounded-full bg-white/20"></div>
+                  <div class="h-2.5 flex-1 rounded-full bg-falta/75"></div>
+                  <div class="h-2.5 w-1/5 rounded-full bg-mist"></div>
                 </div>
-                <p class="mt-3 text-xs font-semibold text-foam">
+                <p class="mt-3 text-xs font-semibold text-text-2">
                   Desfecho: Ansiedade crônica, fadiga cognitiva, desengajamento e evasão.
                 </p>
               </div>
 
               <!-- Cenário 2: Com ICS -->
-              <div class="rounded-xl border border-signal/40 bg-signal/15 p-5">
+              <div class="rounded-xl border border-tide/40 bg-surface p-5 shadow-sm">
                 <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span class="text-xs font-bold tracking-wider text-signal uppercase">Cenário ICS (Cuidado Inteligente)</span>
-                  <span class="font-tech text-xs text-signal">Demanda Calibrada + Alto Recurso</span>
+                  <span class="text-xs font-bold tracking-wider text-deep uppercase">Cenário ICS (Cuidado Inteligente)</span>
+                  <span class="font-tech text-xs text-deep">Demanda Calibrada + Alto Recurso</span>
                 </div>
                 <div class="mt-3 flex items-center gap-2">
-                  <div class="h-2.5 flex-1 rounded-full bg-signal"></div>
-                  <div class="h-2.5 flex-1 rounded-full bg-cyan-300"></div>
+                  <div class="h-2.5 flex-1 rounded-full bg-deep"></div>
+                  <div class="h-2.5 flex-1 rounded-full bg-tide"></div>
                 </div>
-                <p class="mt-3 flex items-center gap-2 text-xs font-semibold text-white">
-                  <Icone nome="check" tamanho={14} class="text-signal" />
+                <p class="mt-3 flex items-center gap-2 text-xs font-semibold text-ink">
+                  <Icone nome="check" tamanho={14} class="text-deep" />
                   <span>Desfecho: Estado de fluxo (flow), autoeficácia fortalecida e florescimento humano.</span>
                 </p>
               </div>
             </div>
 
-            <div class="mt-8 border-t border-white/10 pt-6">
-              <a href={rota('arquitetura')} class="flex items-center justify-between rounded-lg bg-white px-5 py-3 text-sm font-bold text-ink transition-colors hover:bg-foam">
+            <div class="mt-8 border-t border-line pt-6">
+              <a href={rota('arquitetura')} class="flex items-center justify-between rounded-xl bg-deep px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-ink">
                 <span>Ver como a arquitetura do ICS injeta recursos de cuidado</span>
                 <Icone nome="seta" tamanho={16} />
               </a>
@@ -197,12 +209,12 @@ const limitacoes = [
   </section>
 
   <!-- NAVEGAÇÃO ENTRE ABAS -->
-  <section class="border-t border-line bg-surface py-12">
+  <section class="border-t border-line bg-nevoa py-12">
     <div class="mx-auto flex max-w-site flex-wrap items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
       <a href={rota()} class="inline-flex items-center gap-2 text-sm font-bold text-text-2 hover:text-ink">
         <Icone nome="seta-esq" tamanho={16} /> Voltar à Visão Geral
       </a>
-      <a href={rota('arquitetura')} class="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-deep">
+      <a href={rota('arquitetura')} class="inline-flex items-center gap-2 rounded-full bg-deep px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-ink">
         Avançar para Arquitetura do Sistema <Icone nome="seta" tamanho={16} />
       </a>
     </div>
